@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-11-30T00:04:09.679026+00:00",
+  "updatedAt": "2026-11-30T08:04:21.046781+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Forklarer tårene på TV: – Så lavt nede tror jeg ikke at jeg har vært før",
+      "link": "https://www.nrk.no/sport/kasper-moen-flatla-forklarer-tarene-pa-tv_-_-sa-lavt-nede-tror-jeg-ikke-at-jeg-har-vaert-for-1.18089970",
+      "pubDate": "2026-11-30T05:06:17+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ab79f44538d3e57427ed665672b74e891b506094.jpg"
+    },
     {
       "title": "Valet i Spania: Klart fleirtal for høgresida",
       "link": "https://www.nrk.no/urix/valet-i-spania_-klart-fleirtal-for-hogresida-1.18090489",
@@ -13,12 +19,6 @@
       "link": "https://www.nrk.no/vestland/xl/agnes-klevmark-og-lage-dokken-i-der-ingen-skulle-tru-at-nokon-kunne-bu-byggjer-opp-garden-bole-1.18083241",
       "pubDate": "2026-11-29T18:18:34+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/11d8cf994be9e75e9dc1f33b9c137fb0935085e8.jpg"
-    },
-    {
-      "title": "Bolighus brenner ned – over 20 personer er evakuert",
-      "link": "https://www.nrk.no/trondelag/rykker-ut-til-brann-i-bolighus-i-hommelvik-_-fare-for-spredning-1.18090550",
-      "pubDate": "2026-11-29T18:25:45+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2d6c6eb940cb94c44e7bc5918348b2a6a7f10a33.jpg"
     }
   ]
 }
