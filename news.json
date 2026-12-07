@@ -1,22 +1,24 @@
 {
-  "updatedAt": "2026-12-07T00:45:43.177115+00:00",
+  "updatedAt": "2026-12-07T22:46:37.022514+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "USA: Jagerfly styrtet etter feil fra annet amerikansk fly",
-      "link": "https://www.nrk.no/nyheter/usa_-jagerfly-styrtet-etter-feil-fra-annet-amerikansk-fly-1.18094036",
-      "pubDate": "2026-12-06T20:51:28+00:00"
+      "title": "Norske kvinner skal få betre og likare abort­tilbod: – Spent på kva som skjer",
+      "link": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966",
+      "pubDate": "2026-12-07T20:20:43+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8d9ba7253ea6dda6f1e302670c3a1c185e351dc6.jpg"
     },
     {
-      "title": "Hisset seg opp på sidelinjen: – Han er forbanna",
-      "link": "https://www.nrk.no/sport/handball-em_-mats-olsson-refset-spillerne-tross-ledelse-mot-sveits_-_-slurver-for-mye-1.18094033",
-      "pubDate": "2026-12-06T20:26:09+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/972547da8f6bdecce10f6c47eb33ab63f476913a.jpg"
+      "title": "God tur til Sveits, Ståle",
+      "link": "https://www.nrk.no/sport/god-tur-til-sveits_-stale-1.18093021",
+      "pubDate": "2026-12-07T20:20:50+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/50a8b8e47a8e79cd6f75de53e2eb3c0d89f1bff6.jpg"
     },
     {
-      "title": "Israel: Kan bli regjering uten Netanyahu",
-      "link": "https://www.nrk.no/nyheter/israel_-kan-bli-regjering-uten-netanyahu-1.18093995",
-      "pubDate": "2026-12-06T19:19:06+00:00"
+      "title": "Etterlyste kan ha kommet inn i Norge uten kontroll: – Bekymringsfullt og oppsiktsvekkende",
+      "link": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157",
+      "pubDate": "2026-12-07T16:38:59+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/f9ff87b9e9c11e32617c3a6fe32b14a19d23fabe.jpg"
     }
   ]
 }
