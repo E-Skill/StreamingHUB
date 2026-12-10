@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-09T18:10:52.468696+00:00",
+  "updatedAt": "2026-12-10T07:35:25.372127+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Minst åtte drept og 78 såret i et ukrainsk angrep i Russland, ifølge russiske myndigheter",
-      "link": "https://www.nrk.no/nyheter/minst-atte-drept-og-78-saret-i-et-ukrainsk-angrep-i-russland_-ifolge-russiske-myndigheter-1.18095319",
-      "pubDate": "2026-12-09T17:18:12+00:00"
+      "title": "Glimt-stjernene i villrede over skrekktall: – Det er veldig merkelig",
+      "link": "https://www.nrk.no/sport/glimt-stjernene-i-villrede-over-skrekktall_-_-det-er-veldig-merkelig-1.18095400",
+      "pubDate": "2026-12-10T05:16:07+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/c4b1afbdeb4249290bd7531c97124ee738ac1049.jpg"
     },
     {
-      "title": "Prinsesse Dianas «hevnkjole» solgt for 57 millioner kroner, melder Sky News",
-      "link": "https://www.nrk.no/nyheter/prinsesse-dianas-_hevnkjole_-solgt-for-57-millioner-kroner_-melder-sky-news-1.18095278",
-      "pubDate": "2026-12-09T16:38:04+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8c35c49859354c376409867f3731facc28ffe665.jpg"
+      "title": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+      "link": "https://www.nrk.no/ostfold/lonn-veg-tyngst-nar-unge-vel-utdanning_-_-eit-trist-utgangspunkt-1.18058303",
+      "pubDate": "2026-12-10T04:39:21+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/38a3b28bfabe314293c77857deb961a5eda641b5.jpg"
     },
     {
-      "title": "Måper av grepa til landslagsprofilen: – Det står det stor respekt av",
-      "link": "https://www.nrk.no/sport/maper-av-patrick-bergs-grep_-_-det-star-det-stor-respekt-av-1.18094993",
-      "pubDate": "2026-12-09T16:03:05+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/f8a99caa0d5d3796e37e4f820b6605f934c755cf.jpg"
+      "title": "Politiet: Mann skadet av innbruddstyv i Oslo",
+      "link": "https://www.nrk.no/nyheter/politiet_-mann-skadet-av-innbruddstyv-i-oslo-1.18095398",
+      "pubDate": "2026-12-09T23:50:18+00:00"
     }
   ]
 }
