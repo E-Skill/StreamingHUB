@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-10T07:35:25.372127+00:00",
+  "updatedAt": "2026-12-11T00:39:05.121802+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Glimt-stjernene i villrede over skrekktall: – Det er veldig merkelig",
-      "link": "https://www.nrk.no/sport/glimt-stjernene-i-villrede-over-skrekktall_-_-det-er-veldig-merkelig-1.18095400",
-      "pubDate": "2026-12-10T05:16:07+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/c4b1afbdeb4249290bd7531c97124ee738ac1049.jpg"
+      "title": "Fotballtullball for fall",
+      "link": "https://www.nrk.no/sport/fotballtullball-for-fall-1.18095708",
+      "pubDate": "2026-12-10T21:07:29+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/6d9470b42db8111945070c8487ccc6bc46f63619.jpg"
     },
     {
-      "title": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
-      "link": "https://www.nrk.no/ostfold/lonn-veg-tyngst-nar-unge-vel-utdanning_-_-eit-trist-utgangspunkt-1.18058303",
-      "pubDate": "2026-12-10T04:39:21+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/38a3b28bfabe314293c77857deb961a5eda641b5.jpg"
+      "title": "Brannvesenet: – Vi har mer kontroll",
+      "link": "https://www.nrk.no/trondelag/melding-om-brann-i-trondheim-spektrum-1.18095768",
+      "pubDate": "2026-12-10T19:11:00+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/aacf56b9a1c5fd3e542efd6ca9d4b45cf1fe7f70.jpg"
     },
     {
-      "title": "Politiet: Mann skadet av innbruddstyv i Oslo",
-      "link": "https://www.nrk.no/nyheter/politiet_-mann-skadet-av-innbruddstyv-i-oslo-1.18095398",
-      "pubDate": "2026-12-09T23:50:18+00:00"
+      "title": "Sametingsråd fratas internasjonale oppdrag i et halvt år",
+      "link": "https://www.nrk.no/sapmi/sametingsrad-mister-oppdrag-etter-klimamotet-i-antalya-1.18095541",
+      "pubDate": "2026-12-10T16:31:17+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1f857aade172ebc654a7e9bdddde4fc33b7e210b.jpg"
     }
   ]
 }
