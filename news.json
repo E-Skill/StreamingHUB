@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-12T23:31:40.727472+00:00",
+  "updatedAt": "2026-12-13T10:15:58.174172+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Varsler kraftig hopp i nettleien: – Store investeringer",
+      "link": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956",
+      "pubDate": "2026-12-13T08:59:59+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b4e430da0493a0c3080b15cfebea0406ed13750e.jpg"
+    },
     {
       "title": "Hylles av danskene etter maktdemonstrasjon: – Uhyggelig god",
       "link": "https://www.nrk.no/sport/henny-reistad-hylles-etter-norsk-seier-mot-danmark-1.18096383",
@@ -13,12 +19,6 @@
       "link": "https://www.nrk.no/sport/sonderknust-etter-nytt-fall-_-matte-trostes-av-bjorgen-1.18096348",
       "pubDate": "2026-12-12T16:49:13+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ba36866ffba62df512ba74e84413b63d60d626e4.jpg"
-    },
-    {
-      "title": "Jurydrama for hjemmehåp – Lægreid suveren i jaktsarten",
-      "link": "https://www.nrk.no/sport/jurydrama-for-hjemmehap-_-laegreid-suveren-i-jaktsarten--1.18096301",
-      "pubDate": "2026-12-12T14:15:04+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/f085de6d7c5c9879f9ab46ef6e47dd723d78aa41.jpg"
     }
   ]
 }
