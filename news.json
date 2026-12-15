@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-14T17:15:54.398421+00:00",
+  "updatedAt": "2026-12-15T13:22:42.894775+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Slik skal ME behandles",
+      "link": "https://www.nrk.no/trondelag/xl/kampen-om-me_-nye-retningslinjer-avgjor-hvordan-behandle-postinfeksios-utmattelse-og-me_cfs-1.18031348",
+      "pubDate": "2026-12-15T06:00:00+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e1fd5264c48d0b68cfe583742258b05b7f86b512.jpg"
+    },
     {
       "title": "Du kan bli lurt av kjensla isbadet gir deg",
       "link": "https://www.nrk.no/trondelag/isbading-ser-ikkje-ut-til-a-hjelpe-pa-restitusjon-etter-styrketrening-1.18092760",
@@ -12,12 +18,6 @@
       "title": "SSB: Ingen rentekutt før neste høst",
       "link": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637",
       "pubDate": "2026-12-14T07:01:29+00:00"
-    },
-    {
-      "title": "Norske elever leser dårligere: – Det starter i hjemmet",
-      "link": "https://www.nrk.no/ostfold/xl/barn-leser-darligere_-_-det-er-mye-du-kan-bidra-med-hjemme-1.18084455",
-      "pubDate": "2026-12-14T04:25:01+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7d371823f82786c411069b8265fb25ba95cbc28b.jpg"
     }
   ]
 }
