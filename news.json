@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T13:22:42.894775+00:00",
+  "updatedAt": "2026-12-16T17:34:27.634674+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Skal du ta fillers? Slik finn du ein trygg klinikk",
+      "link": "https://www.nrk.no/nyttig/skal-du-ta-fillers_-slik-finn-du-ein-trygg-klinikk-1.18091319",
+      "pubDate": "2026-12-16T11:59:56+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/c5f3249c19067d839c34896bf244178ec343b620.jpg"
+    },
     {
       "title": "Slik skal ME behandles",
       "link": "https://www.nrk.no/trondelag/xl/kampen-om-me_-nye-retningslinjer-avgjor-hvordan-behandle-postinfeksios-utmattelse-og-me_cfs-1.18031348",
@@ -13,11 +19,6 @@
       "link": "https://www.nrk.no/trondelag/isbading-ser-ikkje-ut-til-a-hjelpe-pa-restitusjon-etter-styrketrening-1.18092760",
       "pubDate": "2026-12-14T10:43:09+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ea98900d8262238dda959971fdebc492fb868ade.jpg"
-    },
-    {
-      "title": "SSB: Ingen rentekutt før neste høst",
-      "link": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637",
-      "pubDate": "2026-12-14T07:01:29+00:00"
     }
   ]
 }
