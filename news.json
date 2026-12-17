@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T16:54:59.606063+00:00",
+  "updatedAt": "2026-12-17T20:51:17.210675+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Vestre-kritikk: – Tal han har snikra saman sjølv",
+      "link": "https://www.nrk.no/mr/helseminister-jan-christian-vestre-skulda-av-mdg-og-frp-for-feil-pris-pa-byte-av-helseplattforma-1.18078075",
+      "pubDate": "2026-12-17T18:17:48+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/73a2fd71d2da1500f269b69da112d952690ca380.jpg"
+    },
     {
       "title": "Ber om to års fengsel for forfatter tiltalt for voldtekt",
       "link": "https://www.nrk.no/nyheter/ber-om-to-ars-fengsel-for-forfatter-tiltalt-for-voldtekt-1.18097472",
@@ -12,12 +18,6 @@
       "link": "https://www.nrk.no/sorlandet/trafikkulykke-pa-e18-1.18097432",
       "pubDate": "2026-12-17T13:45:24+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4d2cd42cd518222168a5a69efb6aa7574d9af578.jpg"
-    },
-    {
-      "title": "Åt for mykje ribbe – hamna på sjukehus med «feittsjokk»",
-      "link": "https://www.nrk.no/ostfold/goran-fekk-brystsmerter-etter-ribbemaltid_-slik-unngar-du-a-ete-for-mykje-i-jula-1.18092782",
-      "pubDate": "2026-12-17T12:14:26+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4f6c0a66d21cfe147578f6a69438e2bb579df5ed.jpg"
     }
   ]
 }
