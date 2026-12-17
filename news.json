@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-16T17:34:27.634674+00:00",
+  "updatedAt": "2026-12-17T16:54:59.606063+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Skal du ta fillers? Slik finn du ein trygg klinikk",
-      "link": "https://www.nrk.no/nyttig/skal-du-ta-fillers_-slik-finn-du-ein-trygg-klinikk-1.18091319",
-      "pubDate": "2026-12-16T11:59:56+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/c5f3249c19067d839c34896bf244178ec343b620.jpg"
+      "title": "Ber om to års fengsel for forfatter tiltalt for voldtekt",
+      "link": "https://www.nrk.no/nyheter/ber-om-to-ars-fengsel-for-forfatter-tiltalt-for-voldtekt-1.18097472",
+      "pubDate": "2026-12-17T15:27:27+00:00"
     },
     {
-      "title": "Slik skal ME behandles",
-      "link": "https://www.nrk.no/trondelag/xl/kampen-om-me_-nye-retningslinjer-avgjor-hvordan-behandle-postinfeksios-utmattelse-og-me_cfs-1.18031348",
-      "pubDate": "2026-12-15T06:00:00+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e1fd5264c48d0b68cfe583742258b05b7f86b512.jpg"
+      "title": "Ni personer involvert i kjedekollisjon på E18",
+      "link": "https://www.nrk.no/sorlandet/trafikkulykke-pa-e18-1.18097432",
+      "pubDate": "2026-12-17T13:45:24+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4d2cd42cd518222168a5a69efb6aa7574d9af578.jpg"
     },
     {
-      "title": "Du kan bli lurt av kjensla isbadet gir deg",
-      "link": "https://www.nrk.no/trondelag/isbading-ser-ikkje-ut-til-a-hjelpe-pa-restitusjon-etter-styrketrening-1.18092760",
-      "pubDate": "2026-12-14T10:43:09+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ea98900d8262238dda959971fdebc492fb868ade.jpg"
+      "title": "Åt for mykje ribbe – hamna på sjukehus med «feittsjokk»",
+      "link": "https://www.nrk.no/ostfold/goran-fekk-brystsmerter-etter-ribbemaltid_-slik-unngar-du-a-ete-for-mykje-i-jula-1.18092782",
+      "pubDate": "2026-12-17T12:14:26+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4f6c0a66d21cfe147578f6a69438e2bb579df5ed.jpg"
     }
   ]
 }
