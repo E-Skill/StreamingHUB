@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-18T10:23:18.682143+00:00",
+  "updatedAt": "2026-12-18T16:24:19.163315+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Cassandra ville bli fin til 30-årsdagen",
-      "link": "https://www.nrk.no/dokumentar/xl/fire-legar-ansvarleg-for-92-klinikkar-_-skadd-etter-botox-behandling-1.18082917",
-      "pubDate": "2026-12-18T09:36:00+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/79aae2a4071290f294720017609a4a71d242831f.jpg"
+      "title": "Drapssiktet lagde bråk i moské: – Folk ble redde og ville komme seg ut",
+      "link": "https://www.nrk.no/artikkel/drapssiktet-lagde-brak-i-moske-folk-ble-redde-og-ville-komme-seg-ut-1536517",
+      "pubDate": "2026-12-18T15:39:36+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8175906d63a3774ba027993d8ba931a00f27148a.jpg"
     },
     {
-      "title": "Politiet etter brannen i Trondheim Spektrum: Fleire teoriar er svekka",
-      "link": "https://www.nrk.no/artikkel/politiet-etter-brannen-i-trondheim-spektrum-fleire-teoriar-er-svekka-1536444",
-      "pubDate": "2026-12-18T09:23:59+00:00"
+      "title": "Mette-Marit krevde innhold i vaktjournaler slettet",
+      "link": "https://www.nrk.no/artikkel/mette-marit-krevde-innhold-i-vaktjournaler-slettet-1536459",
+      "pubDate": "2026-12-18T14:56:55+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/eedb98993c537de38ed944777de2f6f223925a26.jpg"
     },
     {
-      "title": "Granskingen klar: Halvparten av sjøfolkene sier de ikke fikk vite om helserisiko",
-      "link": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596",
-      "pubDate": "2026-12-18T09:14:00+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/a9d43b6deaa5192bcc3d2eb7137ed68c910c98de.jpg"
+      "title": "NRK fjernar første sesong av «Familien Nerdrum»",
+      "link": "https://www.nrk.no/artikkel/nrk-fjernar-forste-sesong-av-familien-nerdrum-1536507",
+      "pubDate": "2026-12-18T14:16:01+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d267c3d2be00fd4b6553ae674fac9f315412a71b.jpg"
     }
   ]
 }
