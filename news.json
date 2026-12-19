@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-19T18:57:02.732890+00:00",
+  "updatedAt": "2026-12-19T21:49:16.030201+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Gasslekkasje i Larvik: Evakuerer flere boliger",
-      "link": "https://www.nrk.no/artikkel/gasslekkasje-i-larvik-evakuerer-flere-boliger-1536567",
+      "title": "En tredje sjanse for Amina",
+      "link": "https://www.nrk.no/buskerud/xl/amina-mistet-alt-to-ganger-1.18095974",
+      "pubDate": "2026-12-19T21:03:52+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b0a9426a2be02e656cced195e695629c1f9eaac8.jpg"
+    },
+    {
+      "title": "Nusa herjet i norsk duell: – Han er ustoppelig",
+      "link": "https://www.nrk.no/artikkel/nusa-herjet-i-norsk-duell-han-er-ustoppelig-1536565",
+      "pubDate": "2026-12-19T19:23:03+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/af3de57ea60c5ac95110279ceadfce818ffa9368.jpg"
+    },
+    {
+      "title": "Gasslekkasje i Larvik – evakuerte beboere får dra hjem igjen",
+      "link": "https://www.nrk.no/artikkel/gasslekkasje-i-larvik-evakuerte-beboere-far-dra-hjem-igjen-1536567",
       "pubDate": "2026-12-19T18:45:40+00:00"
-    },
-    {
-      "title": "Domfelt har blitt ståande fast i kommunal bustadkø: – Det er jo heilt håplaust",
-      "link": "https://www.nrk.no/artikkel/domfelt-har-blitt-staande-fast-i-kommunal-bustadko-det-er-jo-heilt-haplaust-1535266",
-      "pubDate": "2026-12-19T18:40:03+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1364b19c47e7cc94ec77866c0cde7d64108054ad.jpg"
-    },
-    {
-      "title": "Kunstner Odd Nerdrum (82) siktet for overgrep",
-      "link": "https://www.nrk.no/artikkel/kunstner-odd-nerdrum-82-siktet-for-overgrep-1536557",
-      "pubDate": "2026-12-19T17:33:27+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/795e98b0ddb81850989cf26c3c899eb288b5aa33.jpg"
     }
   ]
 }
