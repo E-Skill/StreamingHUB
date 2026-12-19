@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T23:53:17.094535+00:00",
+  "updatedAt": "2026-12-19T08:48:17.679146+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
+      "link": "https://www.nrk.no/tromsogfinnmark/xl/familier-skal-sikre-norsk-suverenitet-pa-svalbard-1.18060831",
+      "pubDate": "2026-12-19T07:25:21+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b9b8c1f8f46c6460b67f1f5165c7823d6f176e1a.jpg"
+    },
     {
       "title": "Luigi Mangione dømt til over 35 års fengsel",
       "link": "https://www.nrk.no/artikkel/luigi-mangione-domt-til-over-35-ars-fengsel-1536538",
@@ -9,16 +15,10 @@
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4c75ba8b7bf46fd773a771d041447215e7037379.jpg"
     },
     {
-      "title": "Filmet da lastebil med 300 griser veltet: – Det kom noen stygge ord",
-      "link": "https://www.nrk.no/artikkel/filmet-da-lastebil-med-300-griser-veltet-det-kom-noen-stygge-ord-1536530",
+      "title": "Filmet da lastebil med 300 slaktede griser veltet: – Det kom noen stygge ord",
+      "link": "https://www.nrk.no/artikkel/filmet-da-lastebil-med-300-slaktede-griser-veltet-det-kom-noen-stygge-ord-1536530",
       "pubDate": "2026-12-18T17:26:41+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ef860427e49f9262cd6eb3c4ac2915abe363eda3.jpg"
-    },
-    {
-      "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
-      "link": "https://www.nrk.no/artikkel/nora-mork-med-klar-melding-etter-semifinaledramaet-vi-er-ikke-maskiner-1536527",
-      "pubDate": "2026-12-18T21:23:58+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/39b634acdcfe06f8ef3a5fadff7ff037cdaaaf9b.jpg"
     }
   ]
 }
