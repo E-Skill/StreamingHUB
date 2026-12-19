@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-19T14:46:58.256428+00:00",
+  "updatedAt": "2026-12-19T18:57:02.732890+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "– Diplomatisk risikosport",
-      "link": "https://www.nrk.no/artikkel/diplomatisk-risikosport-1534360",
-      "pubDate": "2026-12-19T13:50:22+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/127ced88744303e8535b1a288098f6ed729ed766.jpg"
+      "title": "Gasslekkasje i Larvik: Evakuerer flere boliger",
+      "link": "https://www.nrk.no/artikkel/gasslekkasje-i-larvik-evakuerer-flere-boliger-1536567",
+      "pubDate": "2026-12-19T18:45:40+00:00"
     },
     {
-      "title": "Politiet: – Svært glatt på veiene",
-      "link": "https://www.nrk.no/artikkel/politiet-svart-glatt-pa-veiene-1536550",
-      "pubDate": "2026-12-19T12:11:25+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7ad96b2e490818eac33535a2aca91f8308b301b0.jpg"
+      "title": "Domfelt har blitt ståande fast i kommunal bustadkø: – Det er jo heilt håplaust",
+      "link": "https://www.nrk.no/artikkel/domfelt-har-blitt-staande-fast-i-kommunal-bustadko-det-er-jo-heilt-haplaust-1535266",
+      "pubDate": "2026-12-19T18:40:03+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1364b19c47e7cc94ec77866c0cde7d64108054ad.jpg"
     },
     {
-      "title": "Håndballjentene slår tilbake: – Arrogant og historieløst",
-      "link": "https://www.nrk.no/artikkel/handballjentene-slar-tilbake-arrogant-og-historielost-1536547",
-      "pubDate": "2026-12-19T11:49:12+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ef5b059760f7bb5ad3c65915e6449d9f67732472.jpg"
+      "title": "Kunstner Odd Nerdrum (82) siktet for overgrep",
+      "link": "https://www.nrk.no/artikkel/kunstner-odd-nerdrum-82-siktet-for-overgrep-1536557",
+      "pubDate": "2026-12-19T17:33:27+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/795e98b0ddb81850989cf26c3c899eb288b5aa33.jpg"
     }
   ]
 }
