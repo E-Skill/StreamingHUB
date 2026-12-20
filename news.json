@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-20T10:36:52.868889+00:00",
+  "updatedAt": "2026-12-20T15:50:15.402640+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Kommentar: Jul i rød, hvit og blåfjell",
-      "link": "https://www.nrk.no/artikkel/jul-i-rod-hvit-og-blafjell-1536570",
-      "pubDate": "2026-12-20T09:29:31+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/73189586e2fa7d59ad03de55aa9fe2668aa5fb63.jpg"
+      "title": "Alltid med Magnus",
+      "link": "https://www.nrk.no/artikkel/alltid-med-magnus-1535853",
+      "pubDate": "2026-12-20T14:23:24+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d40604596d49cd2250b151f7e08b6b45ccef19f8.jpg"
     },
     {
-      "title": "Lite håp om å finne overlevende etter gruveulykke i India",
-      "link": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
-      "pubDate": "2026-12-20T08:55:05+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d712b015b11ab397b2253780c7dd2c0a29608650.jpg"
+      "title": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
+      "link": "https://www.nrk.no/artikkel/norsk-vm-sensasjon-i-dramatisk-avslutning-hva-er-det-som-skjer-1536592",
+      "pubDate": "2026-12-20T13:48:26+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e7befa55b42ac40941aabe990f86fce10bf985e9.jpg"
     },
     {
-      "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
-      "link": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
-      "pubDate": "2026-12-20T07:44:07+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/623c00b373783f0988f871e3a72896c3dd44a8bd.jpg"
+      "title": "Lucas Pinheiro Braathen fortsetter å herje – vant storslalåmen i Alta Badia",
+      "link": "https://www.nrk.no/artikkel/lucas-pinheiro-braathen-fortsetter-a-herje-vant-storslalamen-i-alta-badia-1536595",
+      "pubDate": "2026-12-20T13:48:14+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/de861c5b5c73b1b5140e84b58fee0e5c14c76d7b.jpg"
     }
   ]
 }
