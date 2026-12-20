@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-20T04:59:53.289290+00:00",
+  "updatedAt": "2026-12-20T10:36:52.868889+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "J.D. Vance møtt med buing på Turning Point-konferanse",
-      "link": "https://www.nrk.no/nyheter/j.d.-vance-mott-med-buing-pa-turning-point-konferanse-1.18097786",
-      "pubDate": "2026-12-20T00:39:51+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d27fd1ba8e64f254f083c8833ea9477394246524.jpg"
+      "title": "Kommentar: Jul i rød, hvit og blåfjell",
+      "link": "https://www.nrk.no/artikkel/jul-i-rod-hvit-og-blafjell-1536570",
+      "pubDate": "2026-12-20T09:29:31+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/73189586e2fa7d59ad03de55aa9fe2668aa5fb63.jpg"
     },
     {
-      "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
-      "link": "https://www.nrk.no/artikkel/demonstrasjoner-i-tel-aviv-utviklet-seg-til-opptoyer-1536569",
-      "pubDate": "2026-12-19T22:24:00+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1f0ad9fa0817b0e612a795bf76893600b3664a7c.jpg"
+      "title": "Lite håp om å finne overlevende etter gruveulykke i India",
+      "link": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
+      "pubDate": "2026-12-20T08:55:05+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d712b015b11ab397b2253780c7dd2c0a29608650.jpg"
     },
     {
-      "title": "En tredje sjanse for Amina",
-      "link": "https://www.nrk.no/buskerud/xl/amina-mistet-alt-to-ganger-1.18095974",
-      "pubDate": "2026-12-19T21:03:52+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b0a9426a2be02e656cced195e695629c1f9eaac8.jpg"
+      "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
+      "link": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
+      "pubDate": "2026-12-20T07:44:07+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/623c00b373783f0988f871e3a72896c3dd44a8bd.jpg"
     }
   ]
 }
