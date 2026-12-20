@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-20T15:50:15.402640+00:00",
+  "updatedAt": "2026-12-20T19:40:46.602455+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Alltid med Magnus",
-      "link": "https://www.nrk.no/artikkel/alltid-med-magnus-1535853",
-      "pubDate": "2026-12-20T14:23:24+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d40604596d49cd2250b151f7e08b6b45ccef19f8.jpg"
+      "title": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
+      "link": "https://www.nrk.no/buskerud/xl/ulovlig-nettkasino-i-norge_-julie-spilte-bort-arv-og-lante-penger-pa-casinofriday-1.18067939",
+      "pubDate": "2026-12-20T19:11:17+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ad727b18fd8a74269dbb9d97eb81b72ab9fbb723.jpg"
     },
     {
-      "title": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
-      "link": "https://www.nrk.no/artikkel/norsk-vm-sensasjon-i-dramatisk-avslutning-hva-er-det-som-skjer-1536592",
-      "pubDate": "2026-12-20T13:48:26+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e7befa55b42ac40941aabe990f86fce10bf985e9.jpg"
+      "title": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
+      "link": "https://www.nrk.no/artikkel/haaland-reagerte-pa-straffesituasjon-i-gigantoppgjoret-i-alle-dager-1536604",
+      "pubDate": "2026-12-20T18:24:16+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/5ed9565a7947c0f27c39acc6e3bcbc674b39cef2.jpg"
     },
     {
-      "title": "Lucas Pinheiro Braathen fortsetter å herje – vant storslalåmen i Alta Badia",
-      "link": "https://www.nrk.no/artikkel/lucas-pinheiro-braathen-fortsetter-a-herje-vant-storslalamen-i-alta-badia-1536595",
-      "pubDate": "2026-12-20T13:48:14+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/de861c5b5c73b1b5140e84b58fee0e5c14c76d7b.jpg"
+      "title": "Mann ranet medisiner på apotek",
+      "link": "https://www.nrk.no/artikkel/mann-ranet-medisiner-pa-apotek-1536602",
+      "pubDate": "2026-12-20T17:17:58+00:00"
     }
   ]
 }
