@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-21T07:52:15.941171+00:00",
+  "updatedAt": "2026-12-21T17:21:40.707313+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Éin person var fastklemt etter kollisjon på Jærvegen",
-      "link": "https://www.nrk.no/artikkel/ein-person-var-fastklemt-etter-kollisjon-pa-jarvegen-1536618",
-      "pubDate": "2026-12-21T06:55:27+00:00"
+      "title": "To nordmenn i seierskampen i voldsom snø: – Nesten som å kjøre i blinde",
+      "link": "https://www.nrk.no/artikkel/to-nordmenn-i-seierskampen-i-voldsom-sno-nesten-som-a-kjore-i-blinde-1536711",
+      "pubDate": "2026-12-21T17:06:36+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b5f6299f4020c0d893946b874d37ad8b1272527f.jpg"
     },
     {
-      "title": "Vogntog køyrde utfor E134 Haukelivegen – vegen stengd i lang tid",
-      "link": "https://www.nrk.no/artikkel/vogntog-koyrde-utfor-e134-haukelivegen-vegen-stengd-i-lang-tid-1536612",
-      "pubDate": "2026-12-21T05:05:38+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d5e94c49f16aa126a7a761cc643b8bad602e8082.jpg"
+      "title": "På jobb i «dødssonen»: – Følg med på himmelen",
+      "link": "https://www.nrk.no/artikkel/pa-jobb-i-dodssonen-folg-med-pa-himmelen-1534608",
+      "pubDate": "2026-12-21T16:59:32+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/30ebbd3c3f681a36c407a2d778bf846dcb70c75c.jpg"
     },
     {
-      "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
-      "link": "https://www.nrk.no/artikkel/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet-1536615",
-      "pubDate": "2026-12-21T05:47:14+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/342dd292f7abf118ce7d4ca67fd731aad91f96b1.jpg"
+      "title": "– Eg skal berre liggje på koia og fyre i omnen og drikke god kaffi",
+      "link": "https://www.nrk.no/artikkel/eg-skal-berre-liggje-pa-koia-og-fyre-i-omnen-og-drikke-god-kaffi-1536690",
+      "pubDate": "2026-12-21T16:36:41+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/159a09bbd14743875ea53d15584ea65a7369fafb.jpg"
     }
   ]
 }
