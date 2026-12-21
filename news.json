@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-20T22:48:39.472241+00:00",
+  "updatedAt": "2026-12-21T07:52:15.941171+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "49 millionar kan snart stå utan mat",
-      "link": "https://www.nrk.no/artikkel/49-millionar-kan-snart-sta-utan-mat-1536301",
-      "pubDate": "2026-12-20T22:01:40+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/a97fa111427b24232eafa7b04a682b4e682a9fd7.jpg"
+      "title": "Éin person var fastklemt etter kollisjon på Jærvegen",
+      "link": "https://www.nrk.no/artikkel/ein-person-var-fastklemt-etter-kollisjon-pa-jarvegen-1536618",
+      "pubDate": "2026-12-21T06:55:27+00:00"
     },
     {
-      "title": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
-      "link": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
-      "pubDate": "2026-12-20T20:24:12+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/549d15622de3d67bf8688024623fb9c45fa686e0.jpg"
+      "title": "Vogntog køyrde utfor E134 Haukelivegen – vegen stengd i lang tid",
+      "link": "https://www.nrk.no/artikkel/vogntog-koyrde-utfor-e134-haukelivegen-vegen-stengd-i-lang-tid-1536612",
+      "pubDate": "2026-12-21T05:05:38+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d5e94c49f16aa126a7a761cc643b8bad602e8082.jpg"
     },
     {
-      "title": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
-      "link": "https://www.nrk.no/artikkel/kampen-om-ledervervet-tar-pa-meg-oppgavene-partiet-onsker-1536548",
-      "pubDate": "2026-12-20T20:14:51+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/fa5a0437dcb28a7518d8a6b042a39cfd28fb422f.jpg"
+      "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+      "link": "https://www.nrk.no/artikkel/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet-1536615",
+      "pubDate": "2026-12-21T05:47:14+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/342dd292f7abf118ce7d4ca67fd731aad91f96b1.jpg"
     }
   ]
 }
