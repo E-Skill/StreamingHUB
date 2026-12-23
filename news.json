@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-23T17:33:02.512765+00:00",
+  "updatedAt": "2026-12-23T22:10:12.869433+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Lekre juleoppskrifter fra «Kvelden før kvelden»",
-      "link": "https://www.nrk.no/kultur/lekre-juleoppskrifter-fra-_kvelden-for-kvelden_-1.18096788",
-      "pubDate": "2026-12-23T16:54:42+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2d08d9ae6032bbdd9b94c80ea64d6cf5e4d0881f.jpg"
+      "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+      "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
+      "pubDate": "2026-12-23T21:11:51+00:00"
     },
     {
-      "title": "CAS avviste klage fra russiske skiskyttere – fortsatt utestengt",
-      "link": "https://www.nrk.no/artikkel/cas-avviste-klage-fra-russiske-skiskyttere-fortsatt-utestengt-1536862",
-      "pubDate": "2026-12-23T16:09:41+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7b1e4570fa11cf97c22df2d4a9bc781283f02d5f.jpg"
+      "title": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
+      "link": "https://www.nrk.no/artikkel/usa-sat-henne-pa-sanksjonslista-na-verkar-verken-kredittkort-eller-google-1536748",
+      "pubDate": "2026-12-23T20:14:00+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e443140e6d39ec642d6f78fff97ef725286e5b4f.jpg"
     },
     {
-      "title": "Mindreårig gutt siktet for å ha bestilt drap i Oslo",
-      "link": "https://www.nrk.no/artikkel/mindrearig-gutt-siktet-for-a-ha-bestilt-drap-i-oslo-1536534",
-      "pubDate": "2026-12-23T15:51:38+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/19728592fe08689caee51a43c7d9e31a11726d0a.jpg"
+      "title": "Mehl om ledervervet: – Jeg har lyst til å tenke mer, det er et stort spørsmål",
+      "link": "https://www.nrk.no/artikkel/mehl-om-ledervervet-jeg-har-lyst-til-a-tenke-mer-det-er-et-stort-sporsmal-1536830",
+      "pubDate": "2026-12-23T20:43:50+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2cb2c37b8ac306f9e10205b567b2c53db9e3db13.jpg"
     }
   ]
 }
