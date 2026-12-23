@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-22T23:08:26.306120+00:00",
+  "updatedAt": "2026-12-23T03:17:43.156154+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "The New York Times: Clint Eastwood (96) er død",
+      "link": "https://www.nrk.no/artikkel/the-new-york-times-clint-eastwood-96-er-dod-1536819",
+      "pubDate": "2026-12-23T01:45:03+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/6c6b187795c75cb0844394fbaa5e7bf3787952d8.jpg"
+    },
+    {
+      "title": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
+      "link": "https://www.nrk.no/artikkel/trump-tok-imot-israels-nye-statsminister-opp-til-han-hva-som-skjer-med-hamas-1536818",
+      "pubDate": "2026-12-23T00:00:55+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/c8937bdbe68d8818c0e51b0f9483888be2786255.jpg"
+    },
     {
       "title": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
       "link": "https://www.nrk.no/artikkel/trondheim-kvelte-ekskjarasten-til-ho-svima-av-tre-gongar-1536644",
       "pubDate": "2026-12-22T21:39:47+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8bc3a6b647c34134c519fb9321497127240e12ed.jpg"
-    },
-    {
-      "title": "Endrar rutinar etter pakketjuveri i Froland",
-      "link": "https://www.nrk.no/artikkel/endrar-rutinar-etter-pakketjuveri-i-froland-1536742",
-      "pubDate": "2026-12-22T20:50:35+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ef9fcf209ac27b773996ec7e12a936374f94873a.jpg"
-    },
-    {
-      "title": "USA med store militærøvelser nær Cuba",
-      "link": "https://www.nrk.no/artikkel/usa-med-store-militarovelser-nar-cuba-1536806",
-      "pubDate": "2026-12-22T20:34:25+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d6ea7a09e0abd7f97757d734a1d956694ac2a033.jpg"
     }
   ]
 }
