@@ -11,165 +11,38 @@
     <meta name="description" content="Streaming HUB med strømmetjenester, vær og siste nyheter fra NRK.">
 
     <style>
-        /* --- STANDARD MØRKMODUS (Standard) --- */
         :root {
-            --bg-color: #030d17;
-            --bg-image: none;
-            --bg-overlay: transparent;
-            --panel: rgba(17, 24, 39, 0.65);
-            --panel-soft: rgba(17, 24, 39, 0.85);
-            --tile: rgba(18, 31, 45, 0.75);
-            --tile-alt: rgba(14, 20, 31, 0.7);
+            --bg: #030d17;
+            --bg-2: #081821;
+            --panel: rgba(17, 24, 39, 0.7);
+            --panel-soft: rgba(17, 24, 39, 0.9);
+            --tile: rgba(18, 31, 45, 0.92);
+            --tile-alt: rgba(14, 20, 31, 0.8);
             --text: #eef5ff;
-            --muted: rgba(255,255,255,0.75);
-            --muted-2: rgba(255,255,255,0.5);
-            --line: rgba(255,255,255,0.1);
+            --muted: rgba(255,255,255,0.65);
+            --muted-2: rgba(255,255,255,0.38);
+            --line: rgba(255,255,255,0.05);
             --accent: #007bff;
-            --blur: blur(12px);
+            --accent-light: #4da6ff;
         }
 
-        /* Light Mode */
-        body.theme-light {
-            --bg-color: #f0f4f8;
-            --bg-image: none;
-            --bg-overlay: transparent;
-            --panel: rgba(255, 255, 255, 0.85);
-            --panel-soft: rgba(240, 244, 248, 0.95);
-            --tile: rgba(255, 255, 255, 0.9);
-            --tile-alt: rgba(230, 238, 245, 0.85);
-            --text: #1a2530;
-            --muted: rgba(0,0,0,0.6);
-            --muted-2: rgba(0,0,0,0.4);
-            --line: rgba(0,0,0,0.1);
-            --accent: #0066cc;
-        }
-
-        /* Vår Mode (Spring) */
-        body.theme-spring {
-            --bg-color: #000;
-            --bg-image: url('Images/vår.png');
-            --bg-overlay: rgba(0, 0, 0, 0.1); /* Nesten usynlig overlay for å la bildet poppe */
-            --panel: rgba(0, 0, 0, 0.25);
-            --panel-soft: rgba(0, 0, 0, 0.35); /* Rent mørkt glass */
-            --tile: rgba(0, 0, 0, 0.3);
-            --text: #ffffff;
-            --muted: rgba(255, 255, 255, 0.85);
-            --line: rgba(255, 255, 255, 0.15);
-            --accent: #4caf50;
-            --blur: blur(8px); /* Nok blur til å lese tekst, lite nok til å se bildet */
-        }
-
-        /* Summer Mode */
-        body.theme-summer {
-            --bg-color: #000;
-            --bg-image: url('Images/sommer.png');
-            --bg-overlay: rgba(0, 0, 0, 0.1);
-            --panel: rgba(0, 0, 0, 0.25);
-            --panel-soft: rgba(0, 0, 0, 0.35);
-            --tile: rgba(0, 0, 0, 0.3);
-            --text: #ffffff;
-            --muted: rgba(255, 255, 255, 0.85);
-            --line: rgba(255, 255, 255, 0.15);
-            --accent: #f59e0b;
-            --blur: blur(8px);
-        }
-
-        /* Autumn Mode */
-        body.theme-autumn {
-            --bg-color: #000;
-            --bg-image: url('Images/høst.png');
-            --bg-overlay: rgba(0, 0, 0, 0.1);
-            --panel: rgba(0, 0, 0, 0.25);
-            --panel-soft: rgba(0, 0, 0, 0.35);
-            --tile: rgba(0, 0, 0, 0.3);
-            --text: #ffffff;
-            --muted: rgba(255, 255, 255, 0.85);
-            --line: rgba(255, 255, 255, 0.15);
-            --accent: #e67300;
-            --blur: blur(8px);
-        }
-
-        /* Winter Mode (Nordlys/Kald) */
-        body.theme-winter {
-            --bg-color: #000;
-            --bg-image: url('Images/vinter.png');
-            --bg-overlay: rgba(0, 0, 0, 0.1);
-            --panel: rgba(0, 0, 0, 0.25);
-            --panel-soft: rgba(0, 0, 0, 0.35);
-            --tile: rgba(0, 0, 0, 0.3);
-            --text: #ffffff;
-            --muted: rgba(255, 255, 255, 0.85);
-            --line: rgba(255, 255, 255, 0.15);
-            --accent: #3399ff;
-            --blur: blur(8px);
-        }
-
-        /* Christmas Mode */
+        /* Julemodus (1. desember til og med 30. desember) */
         body.theme-christmas {
-            --bg-color: #000;
-            --bg-image: url('Images/jul.png');
-            --bg-overlay: rgba(0, 0, 0, 0.15);
-            --panel: rgba(0, 0, 0, 0.3);
-            --panel-soft: rgba(0, 0, 0, 0.45);
-            --tile: rgba(0, 0, 0, 0.35);
-            --text: #ffffff;
-            --muted: rgba(255, 255, 255, 0.85);
-            --line: rgba(255, 255, 255, 0.2);
-            --accent: #ef4444;
-            --blur: blur(8px);
+            --bg: #12080a;
+            --bg-2: #1f0e12;
+            --tile: rgba(42, 18, 22, 0.88);
+            --accent: #c92a2a;
+            --accent-light: #ff8787;
         }
 
-        /* Easter Mode */
-        body.theme-easter {
-            --bg-color: #000;
-            --bg-image: url('Images/påske.png');
-            --bg-overlay: rgba(0, 0, 0, 0.1);
-            --panel: rgba(0, 0, 0, 0.25);
-            --panel-soft: rgba(0, 0, 0, 0.35);
-            --tile: rgba(0, 0, 0, 0.3);
-            --text: #ffffff;
-            --muted: rgba(255, 255, 255, 0.85);
-            --line: rgba(255, 255, 255, 0.15);
-            --accent: #eab308;
-            --blur: blur(8px);
-        }
-
-        /* Pride Mode */
-        body.theme-pride {
-            --bg-color: #09090b;
-            --bg-image: none;
-            --bg-overlay: transparent;
-            --panel: rgba(24, 24, 27, 0.85);
-            --panel-soft: rgba(9, 9, 11, 0.95);
-            --tile: rgba(24, 24, 27, 0.92);
-            --text: #fafafa;
-            --muted: rgba(250, 250, 250, 0.7);
-            --line: rgba(236, 72, 153, 0.25);
-            --accent: #ec4899;
-        }
-        body.theme-pride::after {
-            content: "";
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 5px;
-            background: linear-gradient(to right, #e74c3c, #e67e22, #f1c40f, #2ecc71, #3498db, #9b59b6);
-            z-index: 2000;
-        }
-
-        /* Standby Mode */
-        body.theme-standby {
-            --bg-color: #000000;
-            --bg-image: none;
-            --bg-overlay: transparent;
-            --panel: rgba(10, 10, 10, 0.9);
-            --panel-soft: rgba(5, 5, 5, 0.95);
-            --tile: rgba(10, 10, 10, 0.95);
-            --text: #666666;
-            --muted: rgba(102, 102, 102, 0.6);
-            --line: rgba(255,255,255,0.02);
-            --accent: #333333;
+        /* Nyttårsmodus (31. desember og 1. januar) */
+        body.theme-newyear {
+            --bg: #050714;
+            --bg-2: #0c1229;
+            --tile: rgba(16, 22, 48, 0.88);
+            --text: #f8fafc;
+            --accent: #f5c542;
+            --accent-light: #ffe082;
         }
 
         * { box-sizing: border-box; }
@@ -177,8 +50,7 @@
         html, body {
             height: 100%;
             margin: 0;
-            background-color: var(--bg-color);
-            background-image: var(--bg-image);
+            background-color: var(--bg);
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -188,25 +60,19 @@
             overflow-y: auto;
             scrollbar-width: none;
             -ms-overflow-style: none;
-            transition: background-color 0.4s ease, color 0.4s ease;
+            transition: background-image 0.5s ease, background-color 0.5s ease;
         }
 
-        /* Overlegg for å gjøre lys tekst lesbar uten å drepe bildet */
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: var(--bg-overlay);
-            pointer-events: none;
-            z-index: 0;
-            transition: background-color 0.4s ease;
+        ::-webkit-scrollbar {
+            display: none;
+            width: 0px;
+            background: transparent;
         }
 
-        ::-webkit-scrollbar { display: none; width: 0px; }
-        * { scrollbar-width: none; }
+        * {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
 
         body {
             display: flex;
@@ -219,8 +85,6 @@
             width: 100%;
             max-width: 1460px;
             min-height: calc(100vh - 30px);
-            position: relative; 
-            z-index: 1;
         }
 
         .layout {
@@ -230,30 +94,14 @@
             align-items: start;
         }
 
-        /* Sidepaneler med Glassmorfisme */
-        .weather-area, .news-area {
-            backdrop-filter: var(--blur);
-            -webkit-backdrop-filter: var(--blur);
-            background-color: var(--panel-soft);
-            border-radius: 16px;
-            padding: 20px;
-            border: 1px solid var(--line);
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        /* Weather column */
+        .weather-area {
+            padding-top: 16px;
             min-height: calc(100vh - 36px);
             display: flex;
             flex-direction: column;
+            justify-content: flex-start;
         }
-
-        /* HOVEDKOLONNEN ER NÅ GJENNOMSIKTIG SÅ BILDET SYNES! */
-        .main {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding-top: 8px;
-        }
-
-        .weather-area { justify-content: flex-start; }
-        .news-area { padding: 20px 10px 20px 20px; }
 
         .weather-head {
             margin: 0 0 14px;
@@ -265,29 +113,22 @@
             justify-content: space-between;
         }
 
-        .weather-head span#weather-title {
-            cursor: pointer;
-            transition: color 0.2s;
-        }
-        .weather-head span#weather-title:hover {
-            color: var(--accent);
-            text-decoration: underline;
-        }
-
         .city-select {
             width: 100%;
-            background: rgba(0,0,0,0.2);
+            background: var(--bg-2);
             color: var(--text);
-            border: 1px solid var(--line);
-            border-radius: 8px;
-            padding: 8px 12px;
-            font-size: 0.9rem;
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 0.85rem;
             font-family: inherit;
             margin-bottom: 12px;
             cursor: pointer;
         }
-        .city-select:focus { border-color: var(--accent); outline: none; }
-        .city-select option { background: var(--bg-2); color: var(--text); }
+        .city-select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
 
         .weather-box {
             width: 100%;
@@ -325,7 +166,11 @@
             margin-left: 2px;
         }
 
-        .weather-feels { color: var(--muted); font-size: 1.0rem; margin-top: 8px; }
+        .weather-feels {
+            color: var(--muted);
+            font-size: 1.0rem;
+            margin-top: 8px;
+        }
 
         .weather-meta {
             margin-top: 12px;
@@ -341,7 +186,12 @@
             justify-content: space-between;
             align-items: center;
         }
-        .weather-meta strong { color: var(--text); font-size: 0.9rem; font-weight: 600; }
+
+        .weather-meta strong {
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
 
         .wind-direction-arrow {
             display: inline-block;
@@ -360,13 +210,14 @@
             justify-content: space-between;
             gap: 8px;
             width: 100%;
+            max-width: 220px;
         }
 
         .weather-updated button,
         .news-footer button {
-            background: rgba(0,0,0,0.2);
-            color: var(--text);
-            border: 1px solid var(--line);
+            background: rgba(255,255,255,0.02);
+            color: #dfeeff;
+            border: 1px solid rgba(255,255,255,0.06);
             border-radius: 8px;
             padding: 6px 10px;
             font: inherit;
@@ -374,7 +225,11 @@
             cursor: pointer;
             transition: background 0.2s;
         }
-        .weather-updated button:hover, .news-footer button:hover { background: var(--line); }
+
+        .weather-updated button:hover,
+        .news-footer button:hover {
+            background: rgba(255,255,255,0.08);
+        }
 
         .hourly-forecast {
             display: flex;
@@ -387,7 +242,8 @@
 
         .hour-card {
             width: 100%;
-            background: rgba(0,0,0,0.15);
+            max-width: 100%;
+            background: rgba(255,255,255,0.02);
             border-radius: 10px;
             padding: 10px 12px;
             text-align: left;
@@ -402,15 +258,22 @@
         .hour-icon { font-size: 1.2rem; }
         .hour-temp { font-weight: 700; font-size: 1rem; }
 
+        .main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 8px;
+            min-height: calc(100vh - 36px);
+        }
+
         h1.title {
             margin: 6px 0 0;
-            font-size: 2.6rem;
+            font-size: 2.4rem;
             line-height: 1.05;
             letter-spacing: -0.03em;
             font-weight: 800;
             color: var(--text);
             text-align: center;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
         }
 
         .services-block {
@@ -432,28 +295,24 @@
 
         .section-header {
             margin: 0;
-            font-size: 1.1rem;
+            font-size: 1rem;
             color: var(--muted);
             font-weight: 700;
-            text-shadow: 0 1px 4px rgba(0,0,0,0.4);
         }
 
         .recipe-nav-btn {
-            background: rgba(0,0,0,0.3);
-            border: 1px solid var(--line);
-            color: var(--text);
-            font-size: 0.95rem;
+            background: none;
+            border: none;
+            color: var(--muted);
+            font-size: 1rem;
             font-weight: 700;
             cursor: pointer;
-            padding: 6px 14px;
-            border-radius: 20px;
+            padding: 0;
             font-family: inherit;
-            transition: all 0.2s;
+            transition: color 0.2s;
         }
         .recipe-nav-btn:hover {
-            background: var(--accent);
-            color: #fff;
-            border-color: var(--accent);
+            color: var(--text);
         }
 
         .service-grid {
@@ -467,7 +326,6 @@
             justify-items: center;
         }
 
-        /* App-fliser som flyter på bakgrunnen */
         .service-card {
             display: flex;
             flex-direction: column;
@@ -475,23 +333,19 @@
             justify-content: center;
             width: 160px;
             min-height: 140px;
-            border-radius: 14px;
+            border-radius: 10px;
             background: var(--tile);
-            border: 1px solid var(--line);
+            border: 1px solid rgba(255,255,255,0.04);
             text-decoration: none;
             color: var(--text);
-            box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.01);
             padding: 14px 12px 12px;
-            transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
-            backdrop-filter: var(--blur);
-            -webkit-backdrop-filter: var(--blur);
+            transition: transform 0.12s ease, filter 0.12s ease;
         }
 
         .service-card:hover {
-            transform: translateY(-4px);
-            filter: brightness(1.15);
-            box-shadow: 0 12px 28px rgba(0,0,0,0.3);
-            border-color: var(--accent);
+            transform: translateY(-1px);
+            filter: brightness(1.06);
         }
 
         .service-logo {
@@ -500,18 +354,24 @@
             object-fit: contain;
             display: block;
             margin-bottom: 12px;
-            filter: drop-shadow(0 3px 6px rgba(0,0,0,0.4));
         }
 
         .service-label {
             font-size: 0.95rem;
             font-weight: 600;
-            color: var(--text);
-            text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+            color: #f0f5ff;
+        }
+
+        .news-area {
+            padding-top: 10px;
+            min-height: calc(100vh - 36px);
+            display:flex;
+            flex-direction:column;
         }
 
         .news-panel {
             width: 100%;
+            min-height: calc(100vh - 36px);
             background: transparent;
             border: none;
             color: var(--text);
@@ -524,7 +384,7 @@
             display: flex;
             align-items: center;
             justify-content: flex-start;
-            gap: 10px;
+            gap: 8px;
             margin-bottom: 12px;
             padding-right: 6px;
         }
@@ -535,14 +395,12 @@
             object-fit: contain;
             display: block;
             flex-shrink: 0;
-            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
         }
 
         .news-header h2 {
             margin: 0;
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 700;
-            text-shadow: 0 1px 4px rgba(0,0,0,0.4);
         }
 
         .news-list {
@@ -550,7 +408,7 @@
             flex-direction: column;
             gap: 12px;
             overflow: visible;
-            padding-right: 14px;
+            padding-right: 6px;
             flex: 1 1 auto;
         }
 
@@ -572,11 +430,10 @@
         .news-thumb {
             width: 96px;
             height: 72px;
-            border-radius: 10px;
+            border-radius: 8px;
             object-fit: cover;
-            background: rgba(0,0,0,0.3);
+            background: rgba(255,255,255,0.06);
             flex-shrink: 0;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
         }
 
         .news-text {
@@ -593,11 +450,10 @@
             display: -webkit-box;
             -webkit-line-clamp: 2;
             -webkit-box-orient: vertical;
-            text-shadow: 0 1px 2px rgba(0,0,0,0.4);
         }
 
         .news-time {
-            color: var(--muted);
+            color: var(--muted-2);
             font-size: 0.78rem;
             margin-top: 4px;
         }
@@ -611,93 +467,25 @@
             font-size: 0.8rem;
             padding-top: 8px;
             border-top: 1px solid var(--line);
-            padding-right: 14px;
         }
 
-        /* --- SETTINGS / THEME BUTTON --- */
-        .theme-toggle-btn {
-            position: fixed;
-            top: 15px;
-            right: 20px;
-            background: var(--panel-soft);
-            color: var(--text);
-            border: 1px solid var(--line);
-            border-radius: 50%;
-            width: 48px;
-            height: 48px;
-            font-size: 1.4rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            z-index: 1500;
-            box-shadow: 0 6px 16px rgba(0,0,0,0.3);
-            backdrop-filter: var(--blur);
-            -webkit-backdrop-filter: var(--blur);
-            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-        }
-        .theme-toggle-btn:hover {
-            transform: scale(1.12);
-            border-color: var(--accent);
-            background: var(--tile);
-        }
-
-        /* Theme Selector Menu */
-        .theme-menu {
-            position: fixed;
-            top: 75px;
-            right: 20px;
-            background: var(--panel-soft);
-            backdrop-filter: var(--blur);
-            -webkit-backdrop-filter: var(--blur);
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            padding: 10px;
-            box-shadow: 0 12px 30px rgba(0,0,0,0.6);
-            display: none;
-            flex-direction: column;
-            gap: 4px;
-            z-index: 1500;
-            min-width: 190px;
-        }
-        .theme-menu button {
-            background: transparent;
-            color: var(--text);
-            border: none;
-            padding: 10px 14px;
-            text-align: left;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: background 0.2s, color 0.2s;
-        }
-        .theme-menu button:hover {
-            background: var(--accent);
-            color: #fff;
-        }
-
-        /* MODALER */
         .modal-overlay {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0, 0, 0, 0.65);
-            backdrop-filter: blur(8px);
+            background: rgba(0, 0, 0, 0.85);
             display: flex;
             justify-content: center;
             align-items: center;
             z-index: 1000;
         }
         .modal-content {
-            background: var(--panel-soft);
-            backdrop-filter: var(--blur);
-            -webkit-backdrop-filter: var(--blur);
-            color: var(--text);
+            background: #111827;
+            color: #ffffff;
             padding: 30px;
-            border-radius: 16px;
+            border-radius: 12px;
             width: 90%;
             max-width: 650px;
             max-height: 85vh;
@@ -705,21 +493,23 @@
             scrollbar-width: none;
             -ms-overflow-style: none;
             position: relative;
-            border: 1px solid var(--line);
-            box-shadow: 0 15px 45px rgba(0,0,0,0.7);
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
         }
-        .modal-content::-webkit-scrollbar { display: none; width: 0; }
+        .modal-content::-webkit-scrollbar {
+            display: none;
+            width: 0;
+        }
         .close-btn {
-            background: rgba(0,0,0,0.4);
-            color: var(--text);
-            border: 1px solid var(--line);
-            padding: 8px 16px;
-            border-radius: 8px;
+            background: #222;
+            color: #fff;
+            border: 1px solid #444;
+            padding: 6px 14px;
+            border-radius: 6px;
             cursor: pointer;
             font-weight: 600;
-            transition: background 0.2s;
         }
-        .close-btn:hover { background: rgba(0,0,0,0.6); }
+        .close-btn:hover { background: #333; }
         
         .modal-header-actions {
             display: flex;
@@ -733,185 +523,238 @@
             background: var(--accent);
             color: white;
             border: none;
-            padding: 8px 16px;
-            border-radius: 8px;
+            padding: 8px 14px;
+            border-radius: 6px;
             font-weight: bold;
             cursor: pointer;
         }
-        .add-btn:hover { opacity: 0.9; }
-
-        .ai-form-grid-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 15px; }
+        .add-btn:hover { filter: brightness(0.9); }
 
         .checkbox-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
             gap: 10px 12px;
-            background: rgba(0,0,0,0.3);
+            background: #081821;
             padding: 12px 14px;
-            border-radius: 10px;
-            border: 1px solid var(--line);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
             max-height: 160px;
             overflow-y: auto;
             scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .checkbox-grid::-webkit-scrollbar {
+            display: none;
+            width: 0;
         }
 
         .checkbox-item {
-            display: flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--text); cursor: pointer; user-select: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--text);
+            cursor: pointer;
+            user-select: none;
         }
-        .checkbox-item input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; margin: 0; }
 
-        .search-container { margin-bottom: 12px; }
+        .checkbox-item input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            accent-color: var(--accent);
+            cursor: pointer;
+            margin: 0;
+        }
+
+        .checkbox-item span {
+            line-height: 1.2;
+        }
+
+        .search-container {
+            margin-bottom: 12px;
+        }
         .search-input {
             width: 100%;
             padding: 10px 14px;
-            background: rgba(0,0,0,0.3);
-            border: 1px solid var(--line);
+            background: #081821;
+            border: 1px solid rgba(255,255,255,0.15);
             border-radius: 8px;
-            color: var(--text);
+            color: #fff;
             font-size: 0.95rem;
             font-family: inherit;
         }
-        .search-input:focus { outline: none; border-color: var(--accent); }
-        
-        .category-bar { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 12px; scrollbar-width: none; }
+        .search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        .category-bar {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            scrollbar-width: none;
+        }
+        .category-bar::-webkit-scrollbar { display: none; }
         .cat-chip {
-            background: rgba(0,0,0,0.4);
-            color: var(--text);
-            border: 1px solid var(--line);
+            background: rgba(255,255,255,0.06);
+            color: var(--muted);
+            border: 1px solid rgba(255,255,255,0.08);
             border-radius: 20px;
-            padding: 6px 14px;
-            font-size: 0.85rem;
+            padding: 5px 12px;
+            font-size: 0.8rem;
             cursor: pointer;
             white-space: nowrap;
             transition: all 0.2s ease;
         }
-        .cat-chip.active, .cat-chip:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
-        
+        .cat-chip.active, .cat-chip:hover {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
         .recipe-badge {
-            display: inline-block; background: rgba(0, 123, 255, 0.2); color: #66b2ff; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-top: 4px; margin-right: 6px; border: 1px solid rgba(77, 166, 255, 0.3);
+            display: inline-block;
+            background: rgba(0, 123, 255, 0.2);
+            color: var(--accent-light);
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-top: 4px;
+            margin-right: 6px;
+            border: 1px solid rgba(77, 166, 255, 0.3);
         }
         .recipe-badge-time {
-            display: inline-block; background: rgba(40, 167, 69, 0.2); color: #5cdb95; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-top: 4px; border: 1px solid rgba(92, 219, 149, 0.3);
+            display: inline-block;
+            background: rgba(40, 167, 69, 0.2);
+            color: #5cdb95;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-top: 4px;
+            border: 1px solid rgba(92, 219, 149, 0.3);
         }
 
         .recipe-list { display: flex; flex-direction: column; gap: 10px; }
         .recipe-card-item {
-            background: rgba(0,0,0,0.25);
+            background: rgba(255,255,255,0.03);
             padding: 12px;
-            border-radius: 10px;
+            border-radius: 8px;
             cursor: pointer;
             display: flex;
             align-items: center;
             gap: 15px;
-            border: 1px solid var(--line);
+            border: 1px solid rgba(255,255,255,0.04);
             transition: background 0.2s;
         }
-        .recipe-card-item:hover { background: rgba(0,0,0,0.4); }
-        .recipe-thumb { width: 70px; height: 70px; object-fit: cover; border-radius: 8px; flex-shrink: 0; background: rgba(0,0,0,0.5); }
-        .recipe-info h3 { margin: 0 0 3px 0; color: var(--accent); font-size: 1.1em; }
+        .recipe-card-item:hover { background: rgba(255,255,255,0.07); }
+        .recipe-thumb {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 6px;
+            flex-shrink: 0;
+            background: #222;
+        }
+        .recipe-info h3 { margin: 0 0 3px 0; color: var(--accent-light); font-size: 1.1em; }
         .recipe-info p { margin: 0; color: var(--muted); font-size: 0.85em; }
-        
-        .ai-section { margin-top: 25px; text-align: center; border-top: 1px solid var(--line); padding-top: 20px; }
-        .ai-btn { background: #28a745; color: white; border: none; padding: 12px 20px; border-radius: 10px; font-size: 1em; font-weight: bold; cursor: pointer; width: 100%; }
+        .ai-section {
+            margin-top: 25px;
+            text-align: center;
+            border-top: 1px solid var(--line);
+            padding-top: 20px;
+        }
+        .ai-btn {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+        }
         .ai-btn:hover { background: #218838; }
-
         .form-group { margin-bottom: 15px; }
         .form-group label { display: block; margin-bottom: 5px; color: var(--muted); font-size: 0.9em; }
         .form-group input, .form-group textarea, .form-group select {
-            width: 100%; padding: 10px; background: rgba(0,0,0,0.3); border: 1px solid var(--line); color: var(--text); border-radius: 8px; font-family: inherit;
+            width: 100%;
+            padding: 10px;
+            background: #081821;
+            border: 1px solid #333;
+            color: #fff;
+            border-radius: 6px;
+            font-family: inherit;
         }
-        #recipe-file-input { color: var(--text); background: rgba(0,0,0,0.3); border: 1px solid var(--line); border-radius: 8px; padding: 6px; width: 100%; }
-        #recipe-file-input::file-selector-button { background: var(--accent); color: #ffffff; border: none; border-radius: 6px; padding: 8px 12px; margin-right: 12px; font: inherit; font-weight: 600; cursor: pointer; transition: background 0.2s ease; }
+        #recipe-file-input {
+            color: var(--text);
+            background: #081821;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 6px;
+            padding: 6px;
+            width: 100%;
+        }
+        #recipe-file-input::file-selector-button {
+            background: #2b7cd3;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 12px;
+            margin-right: 12px;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        #recipe-file-input::file-selector-button:hover {
+            background: #2460a1;
+        }
         .form-actions { display: flex; gap: 10px; margin-top: 20px; }
-        .save-btn { background: #28a745; color: white; border: none; padding: 10px 18px; border-radius: 8px; font-weight: bold; cursor: pointer; flex: 1; }
+        .save-btn { background: #28a745; color: white; border: none; padding: 10px 18px; border-radius: 6px; font-weight: bold; cursor: pointer; flex: 1; }
         .save-btn:hover { background: #218838; }
-        .recipe-detail-img { width: 100%; max-height: 250px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; }
+        .recipe-detail-img { width: 100%; max-height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; }
 
         @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-        .spinner { display: inline-block; width: 15px; height: 15px; border: 2px solid rgba(255,255,255,0.3); border-radius: 50%; border-top-color: #fff; animation: spin 0.8s linear infinite; vertical-align: middle; margin-right: 6px; }
+        .spinner {
+            display: inline-block; width: 15px; height: 15px;
+            border: 2px solid rgba(255,255,255,0.3); border-radius: 50%;
+            border-top-color: #fff; animation: spin 0.8s linear infinite;
+            vertical-align: middle; margin-right: 6px;
+        }
 
-        .mobile-nav-bar { display: none; }
-
-        /* NETTBRETT / MINDRE SKJERMER */
         @media (max-width: 1100px) {
-            .layout { grid-template-columns: 200px 1fr 280px; gap: 20px; }
-            .service-grid { grid-template-columns: repeat(3, minmax(120px, 1fr)); max-width: 720px; }
+            .layout {
+                grid-template-columns: 200px 1fr 280px;
+                gap: 20px;
+            }
+            .service-grid {
+                grid-template-columns: repeat(3, minmax(120px, 1fr));
+                max-width: 720px;
+            }
             h1.title { font-size: 2.1rem; }
         }
 
-        /* MOBIL-APP MED FANE-NAVIGASJON (Kun skjermer <= 768px) */
         @media (max-width: 768px) {
-            body { padding: 10px 12px 80px; background-attachment: scroll; }
-            .layout { display: block; }
-            .weather-area, .main, .news-area {
-                display: none; width: 100%; padding-top: 4px; border: none; box-shadow: none; background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none;
+            body { padding: 14px; }
+            .layout {
+                grid-template-columns: 1fr;
             }
-            .weather-area.active-tab, .main.active-tab, .news-area.active-tab { display: flex; flex-direction: column; }
-            h1.title { font-size: 2rem; margin: 4px 0 12px; }
-            .services-block { padding-right: 0; margin-top: 0; }
-            .section-header-row { margin-bottom: 12px; }
-
-            .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-            .service-card { width: 100%; min-height: 96px; padding: 12px 6px 8px; border-radius: 12px; background: var(--panel-soft); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
-            .service-logo { width: 44px; height: 44px; margin-bottom: 6px; }
-            .service-label { font-size: 0.8rem; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-            .weather-box, .weather-updated { max-width: 100%; }
-            .weather-head { background: var(--panel-soft); padding: 14px; border-radius: 12px; backdrop-filter: var(--blur); margin-bottom: 10px; }
-            .city-select { padding: 10px 12px; font-size: 1rem; margin-bottom: 14px; }
-            .weather-temp-row { align-items: center; background: var(--panel-soft); padding: 14px; border-radius: 12px; backdrop-filter: var(--blur); }
-            #weather-icon { font-size: 3.2rem !important; }
-            .weather-temp { font-size: 2.8rem; }
-            .weather-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
-            .weather-meta-row { background: var(--panel-soft); backdrop-filter: var(--blur); padding: 10px; border-radius: 8px; font-size: 0.85rem; border: 1px solid var(--line); }
-
-            .hourly-forecast { flex-direction: row; overflow-x: auto; gap: 10px; padding-bottom: 6px; margin-top: 14px; }
-            .hour-card { min-width: 82px; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 10px 6px; text-align: center; flex-shrink: 0; background: var(--panel-soft); backdrop-filter: var(--blur); border: 1px solid var(--line); }
-            .hour-left { flex-direction: column; gap: 2px; }
-
-            .news-header { background: var(--panel-soft); padding: 14px; border-radius: 12px; backdrop-filter: var(--blur); margin-bottom: 10px; }
-            .news-item { background: var(--panel-soft); backdrop-filter: var(--blur); border-radius: 12px; padding: 10px; margin-bottom: 10px; border: 1px solid var(--line); }
-
-            .mobile-nav-bar {
-                position: fixed; bottom: 0; left: 0; width: 100%; height: 65px; background: var(--panel-soft); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-top: 1px solid var(--line); display: flex; justify-content: space-around; align-items: center; z-index: 900; padding-bottom: env(safe-area-inset-bottom);
-            }
-            .mobile-nav-btn { background: none; border: none; color: var(--text); opacity: 0.6; font-size: 0.75rem; font-family: inherit; display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; flex: 1; padding: 6px 0; transition: opacity 0.2s, color 0.2s; }
-            .mobile-nav-btn span.nav-icon { font-size: 1.3rem; line-height: 1; }
-            .mobile-nav-btn.active { color: var(--accent); opacity: 1; font-weight: 600; }
-
-            .modal-content { width: 100%; max-width: 100%; height: 100%; max-height: 100vh; border-radius: 0; padding: 20px 16px; background: var(--panel-soft); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
-            .ai-form-grid-row { grid-template-columns: 1fr 1fr; gap: 8px; }
-            .checkbox-grid { grid-template-columns: repeat(2, 1fr); max-height: 180px; }
-            .form-group input, .form-group textarea, .form-group select, .search-input { font-size: 16px; }
+            .weather-area,
+            .news-area { min-height: auto; }
+            .service-grid { grid-template-columns: repeat(2, minmax(140px, 1fr)); }
+            h1.title { font-size: 1.8rem; }
         }
     </style>
 </head>
 
 <body>
-    <!-- SETTINGS / THEME TOGGLE KNAPP -->
-    <button class="theme-toggle-btn" onclick="toggleThemeMenu()" title="Velg tema">
-        <span id="current-theme-icon">🎨</span>
-    </button>
-    <div id="theme-menu" class="theme-menu">
-        <button onclick="setTheme('auto')">🔄 Automatisk (Sesong/Natt)</button>
-        <button onclick="setTheme('dark')">🌙 Mørkmodus (Standard)</button>
-        <button onclick="setTheme('light')">☀️ Lys modus</button>
-        <button onclick="setTheme('spring')">🌱 Vår</button>
-        <button onclick="setTheme('summer')">🌴 Sommer</button>
-        <button onclick="setTheme('autumn')">🍂 Høst</button>
-        <button onclick="setTheme('winter')">🌌 Vinter</button>
-        <button onclick="setTheme('christmas')">🎄 Jul</button>
-        <button onclick="setTheme('easter')">🐣 Påske</button>
-        <button onclick="setTheme('pride')">🏳️‍🌈 Pride</button>
-        <button onclick="setTheme('standby')">💤 Standby (Natt)</button>
-    </div>
-
     <div class="page">
         <div class="layout">
-            <!-- VÆR-PANEL -->
-            <aside id="weather-section" class="weather-area">
+            <aside class="weather-area">
                 <div class="weather-head">
-                    <span id="weather-title" onclick="openYrCityLink()" title="Klikk for å åpne Yr for valgt by">Været</span>
+                    <span>Været</span>
                 </div>
 
                 <select id="city-selector" class="city-select" onchange="changeCity(this.value)">
@@ -920,7 +763,6 @@
                     <option value="Berlin">Berlin</option>
                     <option value="London">London</option>
                     <option value="Madrid">Madrid</option>
-                    <option value="Molde">Molde</option>
                     <option value="Oslo">Oslo</option>
                     <option value="Paris">Paris</option>
                     <option value="Tokyo">Tokyo</option>
@@ -952,14 +794,14 @@
                                 <span id="precipitation">-- mm</span>
                             </div>
                             <div class="weather-meta-row">
-                                <strong>Fukt:</strong> 
+                                <strong>Luftfuktighet:</strong> 
                                 <span id="humidity">-- %</span>
                             </div>
                         </div>
 
-                        <div style="margin-top: 10px; font-size: 0.82rem; color: var(--text); background: rgba(0,0,0,0.25); padding: 8px; border-radius: 8px; display: flex; flex-direction: column; gap: 4px;">
-                            <div style="text-align: center; font-weight: 600;" id="city-local-time">🕒 Klokken: --:--</div>
-                            <div style="display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 4px;">
+                        <div style="margin-top: 10px; font-size: 0.82rem; color: var(--muted); background: rgba(255,255,255,0.03); padding: 8px; border-radius: 6px; display: flex; flex-direction: column; gap: 4px;">
+                            <div style="text-align: center; font-weight: 600; color: var(--text);" id="city-local-time">🕒 Klokken: --:--</div>
+                            <div style="display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 4px;">
                                 <span id="sun-rise">🌅 --:--</span>
                                 <span id="sun-set">🌇 --:--</span>
                             </div>
@@ -978,8 +820,7 @@
                 </div>
             </aside>
 
-            <!-- HOVEDPANEL (STRØMMETJENESTER & OPPSKRIFTER) -->
-            <main id="hub-section" class="main active-tab">
+            <main class="main">
                 <h1 class="title" id="main-clock">--:--:--</h1>
 
                 <div class="services-block">
@@ -1053,8 +894,7 @@
                 </div>
             </main>
 
-            <!-- NYHETS-PANEL -->
-            <aside id="news-section" class="news-area">
+            <aside class="news-area">
                 <div class="news-panel">
                     <div class="news-header">
                         <a href="https://www.nrk.no/nyheter/" target="_blank">
@@ -1074,33 +914,13 @@
         </div>
     </div>
 
-    <!-- FAST MOBIL-BUNNMENY -->
-    <nav class="mobile-nav-bar">
-        <button class="mobile-nav-btn active" onclick="switchMobileTab('hub', this)">
-            <span class="nav-icon">📺</span>
-            <span>Hub</span>
-        </button>
-        <button class="mobile-nav-btn" onclick="switchMobileTab('weather', this)">
-            <span class="nav-icon">⛅</span>
-            <span>Vær</span>
-        </button>
-        <button class="mobile-nav-btn" onclick="switchMobileTab('news', this)">
-            <span class="nav-icon">📰</span>
-            <span>Nyheter</span>
-        </button>
-        <button class="mobile-nav-btn" onclick="openRecipesModal()">
-            <span class="nav-icon">🍳</span>
-            <span>Oppskrift</span>
-        </button>
-    </nav>
-
     <!-- MODAL 1: OPPSKRIFTSLISTE MED SØK OG FILTER -->
     <div id="recipe-modal" class="modal-overlay" style="display: none;">
         <div class="modal-content">
             <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 15px;">
                 <button class="close-btn" onclick="closeRecipesModal()">Lukk</button>
-                <h2 style="margin:0; font-size: 1.25rem;">Mine Oppskrifter</h2>
-                <button class="add-btn" onclick="openAddRecipeForm()">+ Ny</button>
+                <h2 style="margin:0;">Mine Oppskrifter</h2>
+                <button class="add-btn" onclick="openAddRecipeForm()">+ Ny oppskrift</button>
             </div>
 
             <div class="search-container">
@@ -1127,13 +947,13 @@
         <div class="modal-content">
             <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 15px;">
                 <button class="close-btn" onclick="closeMatAIWizard()">Lukk</button>
-                <h2 style="margin: 0; color: var(--accent); text-align: center; flex: 1;">Mat-AI</h2>
+                <h2 style="margin: 0; color: #28a745; text-align: center; flex: 1;">Mat-AI</h2>
                 <div style="width: 65px;"></div>
             </div>
             
             <!-- STEG 1: SKJEMA -->
             <div id="ai-step-form">
-                <div class="ai-form-grid-row">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 15px;">
                     <div class="form-group" style="margin-bottom:0;">
                         <label>Matkultur / Region</label>
                         <select id="ai-region">
@@ -1167,7 +987,7 @@
                     </div>
                 </div>
 
-                <div class="ai-form-grid-row">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 15px;">
                     <div class="form-group" style="margin-bottom:0;">
                         <label>Antall porsjoner</label>
                         <input type="text" id="ai-servings" value="2 porsjoner">
@@ -1182,7 +1002,7 @@
                     </div>
                 </div>
 
-                <div class="ai-form-grid-row">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 15px;">
                     <div class="form-group" style="margin-bottom:0;">
                         <label>Tidsbruk</label>
                         <input type="text" id="ai-time" value="Under 30 min">
@@ -1340,7 +1160,7 @@
                     <div style="text-align: center; color: var(--muted); font-size: 0.8em; margin: 4px 0;">— eller lim inn bilde-URL —</div>
                     <input type="text" id="recipe-img" placeholder="https://..." oninput="previewImageUrl(this.value)">
                     <div id="image-preview-container" style="margin-top: 10px; display: none; text-align: center;">
-                        <img id="image-preview" src="" alt="Forhåndsvisning" style="max-height: 150px; border-radius: 8px; border: 1px solid var(--line); object-fit: cover;">
+                        <img id="image-preview" src="" alt="Forhåndsvisning" style="max-height: 150px; border-radius: 8px; border: 1px solid #444; object-fit: cover;">
                     </div>
                 </div>
                 <div class="form-group">
@@ -1352,7 +1172,7 @@
                     <textarea id="recipe-instructions" rows="5" required placeholder="1. Skjær entrecôte i biter...&#10;2. Mariner kjøttet..."></textarea>
                 </div>
                 <div class="form-actions">
-                    <button type="button" class="close-btn" onclick="previewFormRecipe()" style="background: #17a2b8; border: none; color: white; font-weight: bold; padding: 10px 18px;">Forhåndsvis</button>
+                    <button type="button" class="close-btn" onclick="previewFormRecipe()" style="background: #17a2b8; border: none; font-weight: bold; padding: 10px 18px;">Forhåndsvis</button>
                     <button type="submit" class="save-btn">Lagre oppskrift</button>
                 </div>
             </form>
@@ -1372,137 +1192,42 @@
     </div>
 
     <script>
-        // --- TEMA- OG SESONG-LOGIKK ---
-        function toggleThemeMenu() {
-            const menu = document.getElementById('theme-menu');
-            menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
-        }
-
-        window.addEventListener('click', (e) => {
-            if (!e.target.closest('.theme-toggle-btn') && !e.target.closest('.theme-menu')) {
-                document.getElementById('theme-menu').style.display = 'none';
-            }
-        });
-
-        function setTheme(themeKey) {
-            localStorage.setItem('streaminghub_theme', themeKey);
-            applyTheme(themeKey);
-            document.getElementById('theme-menu').style.display = 'none';
-        }
-
-        function getAutomaticSeason() {
+        /* --- SESONG- OG HØYTIDSTEMA --- */
+        function applySeasonalTheme() {
             const now = new Date();
-            const hour = now.getHours();
-            const month = now.getMonth() + 1; // 1-12
+            const month = now.getMonth() + 1; // 1 = januar, 12 = desember
             const day = now.getDate();
 
-            // Standby / nattmodus mellom kl 23:00 og 06:00
-            if (hour >= 23 || hour < 6) {
-                return 'standby';
-            }
+            document.body.classList.remove('theme-christmas', 'theme-newyear');
 
-            // Jul: 1. des - 26. des
-            if (month === 12 && day <= 31) {
-                return 'christmas';
+            // Julemodus: 1. desember til og med 30. desember
+            if (month === 12 && day >= 1 && day <= 30) {
+                document.body.classList.add('theme-christmas');
+                document.body.style.backgroundImage = "url('Images/jul.png')";
             }
-
-            // Vinter (Mørketid/Nordlys): Des, Jan, Feb
-            if (month === 12 || month === 1 || month === 2) {
-                return 'winter';
+            // Nyttårsmodus: 31. desember og 1. januar
+            else if ((month === 12 && day === 31) || (month === 1 && day === 1)) {
+                document.body.classList.add('theme-newyear');
+                document.body.style.backgroundImage = "url('Images/nyttår.png')";
             }
-            
-            // Påske: Starten av april (ofte uken før/etter 1. april)
-            if (month === 4 && day <= 10) {
-                return 'easter';
+            // Standard bakgrunn
+            else {
+                document.body.style.backgroundImage = '';
             }
-            
-            // Vår: Mars, April, Mai
-            if (month >= 3 && month <= 5) {
-                return 'spring';
-            }
-
-            // Sommer: Juni, Juli, August
-            if (month >= 6 && month <= 8) {
-                return 'summer';
-            }
-
-            // Høst: Sep, Okt, Nov
-            if (month >= 9 && month <= 11) {
-                return 'autumn';
-            }
-
-            return 'dark'; // Fallback
         }
 
-        function applyTheme(themeKey) {
-            const body = document.body;
-            body.className = '';
-
-            let activeTheme = themeKey;
-            if (!activeTheme || activeTheme === 'auto') {
-                activeTheme = getAutomaticSeason();
-            }
-
-            if (activeTheme === 'light') body.classList.add('theme-light');
-            else if (activeTheme === 'spring') body.classList.add('theme-spring');
-            else if (activeTheme === 'summer') body.classList.add('theme-summer');
-            else if (activeTheme === 'autumn') body.classList.add('theme-autumn');
-            else if (activeTheme === 'winter') body.classList.add('theme-winter');
-            else if (activeTheme === 'christmas') body.classList.add('theme-christmas');
-            else if (activeTheme === 'easter') body.classList.add('theme-easter');
-            else if (activeTheme === 'pride') body.classList.add('theme-pride');
-            else if (activeTheme === 'standby') body.classList.add('theme-standby');
-
-            const icons = {
-                'auto': '🔄',
-                'dark': '🌙',
-                'light': '☀️',
-                'spring': '🌱',
-                'summer': '🌴',
-                'autumn': '🍂',
-                'winter': '🌌',
-                'christmas': '🎄',
-                'easter': '🐣',
-                'pride': '🏳️‍🌈',
-                'standby': '💤'
-            };
-            document.getElementById('current-theme-icon').textContent = icons[activeTheme] || '🎨';
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const savedTheme = localStorage.getItem('streaminghub_theme') || 'auto';
-            applyTheme(savedTheme);
-        });
-
-        // --- BY OG VÆR ---
         const CITIES = {
             'Athen': { lat: 37.9838, lon: 23.7275, tz: 'Europe/Athens' },
             'Bergen': { lat: 60.3913, lon: 5.3221, tz: 'Europe/Oslo' },
             'Berlin': { lat: 52.5200, lon: 13.4050, tz: 'Europe/Berlin' },
             'London': { lat: 51.5074, lon: -0.1278, tz: 'Europe/London' },
             'Madrid': { lat: 40.4168, lon: -3.7038, tz: 'Europe/Madrid' },
-            'Molde': { lat: 62.7375, lon: 7.1591, tz: 'Europe/Oslo' },
             'Oslo': { lat: 59.9139, lon: 10.7522, tz: 'Europe/Oslo' },
             'Paris': { lat: 48.8566, lon: 2.3522, tz: 'Europe/Paris' },
             'Tokyo': { lat: 35.6762, lon: 139.6503, tz: 'Asia/Tokyo' },
             'Trondheim': { lat: 63.4305, lon: 10.3951, tz: 'Europe/Oslo' },
             'Tromsø': { lat: 69.6492, lon: 18.9553, tz: 'Europe/Oslo' },
             'Washington': { lat: 38.9072, lon: -77.0369, tz: 'America/New_York' }
-        };
-
-        const YR_LINKS = {
-            'Athen': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-264371/Hellas/Attica/Athens',
-            'Bergen': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-92416/Norge/Vestland/Bergen/Bergen',
-            'Berlin': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-2950159/Tyskland/Berlin/Berlin',
-            'London': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-2643743/Storbritannia/England/Greater%20London/London',
-            'Madrid': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-3117735/Spania/Madrid/Madrid',
-            'Molde': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-189277/Norge/M%C3%B8re%20og%20Romsdal/Molde/Molde',
-            'Oslo': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-72837/Norge/Oslo/Oslo/Oslo',
-            'Paris': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-2968815/Frankrike/Ile-de-France/Paris',
-            'Tokyo': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-1850147/Japan/Tokyo/Tokyo',
-            'Trondheim': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-150582/Norge/Tr%C3%B8ndelag/Trondheim/Trondheim',
-            'Tromsø': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-305409/Norge/Troms/Troms%C3%B8/Troms%C3%B8',
-            'Washington': 'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-4140963/USA/District%20of%20Columbia/Washington'
         };
 
         let currentCityName = localStorage.getItem('streaminghub_selected_city');
@@ -1517,24 +1242,6 @@
             }
         });
 
-        // Bytte fane på mobil
-        function switchMobileTab(tabName, btnElement) {
-            document.querySelectorAll('.weather-area, .main, .news-area').forEach(el => el.classList.remove('active-tab'));
-            document.querySelectorAll('.mobile-nav-btn').forEach(btn => btn.classList.remove('active'));
-
-            if (tabName === 'hub') {
-                document.getElementById('hub-section').classList.add('active-tab');
-            } else if (tabName === 'weather') {
-                document.getElementById('weather-section').classList.add('active-tab');
-            } else if (tabName === 'news') {
-                document.getElementById('news-section').classList.add('active-tab');
-            }
-
-            if (btnElement) {
-                btnElement.classList.add('active');
-            }
-        }
-
         const WEATHER_INTERVAL = 15 * 60 * 1000;
         const NEWS_API_URL = 'https://streaminghub-news.eskil-sundby.workers.dev/news';
         const NEWS_FALLBACK_URL = 'https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/news.json';
@@ -1548,7 +1255,6 @@
 
         let currentAiOptions = [];
         let chosenRecipeData = null;
-        let seenAiRecipes = [];
 
         let detailOriginModal = 'recipe-modal';
 
@@ -1558,11 +1264,6 @@
                 localStorage.setItem('streaminghub_selected_city', cityName);
                 updateWeather();
             }
-        }
-
-        function openYrCityLink() {
-            const yrUrl = YR_LINKS[currentCityName] || 'https://www.yr.no';
-            window.open(yrUrl, '_blank');
         }
 
         async function getAuthToken() {
@@ -2001,7 +1702,7 @@
             currentRecipeIndex = isPreview ? null : index;
 
             document.getElementById('recipe-detail-body').innerHTML = `
-                <h2 style="margin-top:0; margin-bottom: 5px; color: var(--accent);">${r.title || 'Uten tittel'}</h2>
+                <h2 style="margin-top:0; margin-bottom: 5px;">${r.title || 'Uten tittel'}</h2>
                 <div style="margin-bottom: 8px;">
                     ${r.category ? `<span class="recipe-badge">${r.category}</span>` : ''}
                     ${r.prepTime ? `<span class="recipe-badge-time">${r.prepTime}</span>` : ''}
@@ -2009,9 +1710,9 @@
                 ${r.servings ? `<p style="color:var(--muted); font-size:0.9em; margin: 6px 0 2px 0;"><strong>Porsjoner:</strong> ${r.servings}</p>` : ''}
                 ${r.nutrition ? `<p style="color:var(--muted); font-size:0.9em; margin: 2px 0 12px 0;"><strong>Næringsinnhold:</strong> ${r.nutrition}</p>` : ''}
                 ${r.image ? `<img src="${r.image}" class="recipe-detail-img" style="margin-top:10px;">` : ''}
-                <h3 style="color:var(--accent); margin-bottom:5px;">Ingredienser:</h3>
+                <h3 style="color:var(--accent-light); margin-bottom:5px;">Ingredienser:</h3>
                 <ul style="color:var(--muted); margin-top:0;">${(r.ingredients || []).map(i => `<li>${i}</li>`).join('')}</ul>
-                <h3 style="color:var(--accent); margin-bottom:5px;">Framgangsmåte:</h3>
+                <h3 style="color:var(--accent-light); margin-bottom:5px;">Framgangsmåte:</h3>
                 <p style="white-space: pre-line; color:var(--muted); margin-top:0;">${r.instructions || ''}</p>
             `;
 
@@ -2107,7 +1808,6 @@
         }
 
         function resetAiWizard() {
-            seenAiRecipes = [];
             document.getElementById('ai-step-form').style.display = 'block';
             document.getElementById('ai-step-choices').style.display = 'none';
             document.getElementById('ai-step-modify').style.display = 'none';
@@ -2137,8 +1837,7 @@
                 protein: protein || "AI velger fritt",
                 equipment: equipment,
                 ingredients: fullIngredients,
-                allergies: allergies,
-                previousRecipes: seenAiRecipes
+                allergies: allergies
             };
 
             const generateBtn = document.getElementById('ai-generate-btn');
@@ -2149,7 +1848,7 @@
                 generateBtn.disabled = true;
             }
             if (refreshBtn) {
-                refreshBtn.innerHTML = `<span class="spinner"></span>Finner helt nye retter...`;
+                refreshBtn.innerHTML = `<span class="spinner"></span>Henter nye...`;
                 refreshBtn.disabled = true;
             }
 
@@ -2169,18 +1868,6 @@
                 if (!res.ok) throw new Error(data.error || "Klarte ikke generere retter");
 
                 currentAiOptions = data.recipes;
-
-                if (Array.isArray(currentAiOptions)) {
-                    currentAiOptions.forEach(r => {
-                        if (r.title) {
-                            const entry = `${r.title} (${r.description || ''})`;
-                            if (!seenAiRecipes.includes(entry)) {
-                                seenAiRecipes.push(entry);
-                            }
-                        }
-                    });
-                }
-
                 renderAiOptionsList();
 
                 document.getElementById('ai-step-form').style.display = 'none';
@@ -2214,7 +1901,7 @@
                 card.onclick = () => selectRecipeOption(index);
                 
                 card.innerHTML = `
-                    <h3 style="margin: 0 0 4px 0; color: var(--accent);">Alternativ ${index + 1}: ${recipe.title}</h3>
+                    <h3 style="margin: 0 0 4px 0; color: var(--accent-light);">Alternativ ${index + 1}: ${recipe.title}</h3>
                     <p style="margin: 0 0 6px 0; color: var(--muted);">${recipe.description}</p>
                     <div>
                         <span class="recipe-badge">${recipe.nutrition}</span>
@@ -2236,7 +1923,7 @@
         function renderSelectedRecipeFullView() {
             const container = document.getElementById('selected-recipe-full-view');
             container.innerHTML = `
-                <h2 style="margin-top:0; margin-bottom: 5px; color: var(--accent);">${chosenRecipeData.title || 'Uten tittel'}</h2>
+                <h2 style="margin-top:0; margin-bottom: 5px; color: var(--accent-light);">${chosenRecipeData.title || 'Uten tittel'}</h2>
                 <div style="margin-bottom: 8px;">
                     ${chosenRecipeData.category ? `<span class="recipe-badge">${chosenRecipeData.category}</span>` : ''}
                     ${chosenRecipeData.prepTime ? `<span class="recipe-badge-time">${chosenRecipeData.prepTime}</span>` : ''}
@@ -2244,9 +1931,9 @@
                 <p style="color:var(--muted); font-size: 0.95rem; margin: 4px 0 10px 0;">${chosenRecipeData.description || ''}</p>
                 ${chosenRecipeData.servings ? `<p style="color:var(--muted); font-size:0.9em; margin: 4px 0;"><strong>Porsjoner:</strong> ${chosenRecipeData.servings}</p>` : ''}
                 ${chosenRecipeData.nutrition ? `<p style="color:var(--muted); font-size:0.9em; margin: 4px 0 12px 0;"><strong>Næringsinnhold:</strong> ${chosenRecipeData.nutrition}</p>` : ''}
-                <h3 style="color:var(--accent); margin-bottom:5px;">Ingredienser:</h3>
+                <h3 style="color:var(--accent-light); margin-bottom:5px;">Ingredienser:</h3>
                 <ul style="color:var(--muted); margin-top:0;">${(chosenRecipeData.ingredients || []).map(i => `<li>${i}</li>`).join('')}</ul>
-                <h3 style="color:var(--accent); margin-bottom:5px;">Framgangsmåte:</h3>
+                <h3 style="color:var(--accent-light); margin-bottom:5px;">Framgangsmåte:</h3>
                 <p style="white-space: pre-line; color:var(--muted); margin-top:0;">${chosenRecipeData.instructions || ''}</p>
             `;
         }
@@ -2301,6 +1988,9 @@
 
         document.getElementById('refresh-weather').addEventListener('click', () => updateWeather());
         document.getElementById('refresh-news').addEventListener('click', () => updateNews(true));
+
+        applySeasonalTheme();
+        setInterval(applySeasonalTheme, 60 * 60 * 1000);
 
         updateWeather();
         updateNews();
