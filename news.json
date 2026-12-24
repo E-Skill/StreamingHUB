@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-24T02:31:58.448163+00:00",
+  "updatedAt": "2026-12-24T09:19:39.816766+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Megaflis ramma av datainnbrot",
-      "link": "https://www.nrk.no/artikkel/megaflis-ramma-av-datainnbrot-1536879",
-      "pubDate": "2026-12-24T00:32:37+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d2c2aebb4082119fcb99469589ff7f6bc7421f71.jpg"
+      "title": "Lege advarer: – Vurder å utsette hytteturen",
+      "link": "https://www.nrk.no/artikkel/lege-advarer-vurder-a-utsette-hytteturen-1536777",
+      "pubDate": "2026-12-24T06:48:07+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/c0012f565e9e6fc78cc458bee0ac1b0a82fc03f6.jpg"
     },
     {
-      "title": "Ti år med blålys og juleglede på sykehuset",
-      "link": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
-      "pubDate": "2026-12-23T21:47:58+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ddb7aaa0112fa3ab7c99bb6e72bcbe162967c046.jpg"
+      "title": "Kor ille er det at uvedkomande får tak i personopplysingane dine?",
+      "link": "https://www.nrk.no/artikkel/kor-ille-er-det-at-uvedkomande-far-tak-i-personopplysingane-dine-1536179",
+      "pubDate": "2026-12-24T07:08:30+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/081c3d69eefb97e06ccb2f445fd5b4449c740747.jpg"
     },
     {
-      "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
-      "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
-      "pubDate": "2026-12-23T21:11:51+00:00"
+      "title": "Dødelig halsgrep på nachspiel: Frifunnet for straff",
+      "link": "https://www.nrk.no/artikkel/dodelig-halsgrep-pa-nachspiel-frifunnet-for-straff-1535997",
+      "pubDate": "2026-12-24T06:59:35+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b16a2abc9e007190d1a3bb2040c52c3502817957.jpg"
     }
   ]
 }
