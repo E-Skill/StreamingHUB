@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-23T22:10:12.869433+00:00",
+  "updatedAt": "2026-12-24T02:31:58.448163+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Megaflis ramma av datainnbrot",
+      "link": "https://www.nrk.no/artikkel/megaflis-ramma-av-datainnbrot-1536879",
+      "pubDate": "2026-12-24T00:32:37+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d2c2aebb4082119fcb99469589ff7f6bc7421f71.jpg"
+    },
+    {
+      "title": "Ti år med blålys og juleglede på sykehuset",
+      "link": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
+      "pubDate": "2026-12-23T21:47:58+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ddb7aaa0112fa3ab7c99bb6e72bcbe162967c046.jpg"
+    },
     {
       "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
       "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
       "pubDate": "2026-12-23T21:11:51+00:00"
-    },
-    {
-      "title": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
-      "link": "https://www.nrk.no/artikkel/usa-sat-henne-pa-sanksjonslista-na-verkar-verken-kredittkort-eller-google-1536748",
-      "pubDate": "2026-12-23T20:14:00+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e443140e6d39ec642d6f78fff97ef725286e5b4f.jpg"
-    },
-    {
-      "title": "Mehl om ledervervet: – Jeg har lyst til å tenke mer, det er et stort spørsmål",
-      "link": "https://www.nrk.no/artikkel/mehl-om-ledervervet-jeg-har-lyst-til-a-tenke-mer-det-er-et-stort-sporsmal-1536830",
-      "pubDate": "2026-12-23T20:43:50+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2cb2c37b8ac306f9e10205b567b2c53db9e3db13.jpg"
     }
   ]
 }
