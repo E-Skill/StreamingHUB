@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-25T01:46:54.013022+00:00",
+  "updatedAt": "2026-12-25T08:16:41.020491+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Melding om brann i flermannsbolig på Nesodden",
-      "link": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
-      "pubDate": "2026-12-25T01:28:22+00:00"
+      "title": "Da Thailands eksstatsminister skulle knuse United",
+      "link": "https://www.nrk.no/artikkel/da-thailands-eksstatsminister-skulle-knuse-united-1536452",
+      "pubDate": "2026-12-25T07:36:26+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/78a3186ca4049d93cd4c9a6709ad6512e0dfca95.jpg"
     },
     {
-      "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
-      "link": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
-      "pubDate": "2026-12-24T20:34:20+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/fe61efd737e62e1fee21672988631d134f19a57b.jpg"
+      "title": "Trump varslar svar om Serbia-eksplosjonen",
+      "link": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
+      "pubDate": "2026-12-25T04:25:38+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/dec2b877f75d0a3c373657c841338e76f867df89.jpg"
     },
     {
-      "title": "Vipps beklagar trøbbel på julaftan",
-      "link": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
-      "pubDate": "2026-12-24T20:18:36+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1157f2c1add4454717e511968d4acf80031d9fc4.jpg"
+      "title": "Bilist kjørte mot kjøreretningen på E18",
+      "link": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308",
+      "pubDate": "2026-12-25T01:44:47+00:00"
     }
   ]
 }
