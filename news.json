@@ -1,7 +1,12 @@
 {
-  "updatedAt": "2026-12-24T21:30:17.181493+00:00",
+  "updatedAt": "2026-12-25T01:46:54.013022+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Melding om brann i flermannsbolig på Nesodden",
+      "link": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
+      "pubDate": "2026-12-25T01:28:22+00:00"
+    },
     {
       "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
       "link": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
@@ -9,16 +14,10 @@
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/fe61efd737e62e1fee21672988631d134f19a57b.jpg"
     },
     {
-      "title": "Vipps har problem: – Vi jobbar på spreng",
-      "link": "https://www.nrk.no/artikkel/vipps-har-problem-vi-jobbar-pa-spreng-1536924",
+      "title": "Vipps beklagar trøbbel på julaftan",
+      "link": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
       "pubDate": "2026-12-24T20:18:36+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1157f2c1add4454717e511968d4acf80031d9fc4.jpg"
-    },
-    {
-      "title": "Nasa feirar jul med bilde av «juletreklynge»",
-      "link": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
-      "pubDate": "2026-12-24T20:00:37+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ea5a91f6abf3b3bdc34f28267e1966f9edce01d7.jpg"
     }
   ]
 }
