@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T13:51:56.701073+00:00",
+  "updatedAt": "2026-12-26T18:31:12.804931+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Brøytebil av veien – politiet advarer",
-      "link": "https://www.nrk.no/artikkel/broytebil-av-veien-politiet-advarer-1536973",
-      "pubDate": "2026-12-26T11:47:30+00:00"
+      "title": "Reagerte sterkt på drone i VM: – Dummaste eg har vore med på",
+      "link": "https://www.nrk.no/artikkel/reagerte-sterkt-pa-drone-i-vm-dummaste-eg-har-vore-med-pa-1536983",
+      "pubDate": "2026-12-26T17:51:17+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/3326e7af476589d56d898cdc62b93707ee182f1d.jpg"
     },
     {
-      "title": "Nytt bunadsbrekk på Gjøvik",
-      "link": "https://www.nrk.no/artikkel/nytt-bunadsbrekk-pa-gjovik-1536969",
-      "pubDate": "2026-12-26T11:58:49+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/13708cd718a26529e78247ca1828af8768b70f48.jpg"
+      "title": "– Vi ser teikn på at Russland har rota det til",
+      "link": "https://www.nrk.no/artikkel/vi-ser-teikn-pa-at-russland-har-rota-det-til-1536982",
+      "pubDate": "2026-12-26T16:48:21+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/f6f61ef8e1473838bb5538ba1ae21914ff66d2f8.jpg"
     },
     {
-      "title": "Innrømmer sykdomstrøbbel: – Jeg har vært sliten",
-      "link": "https://www.nrk.no/sport/innrommer-sykdomstrobbel-tross-drommestart_-_-jeg-har-vaert-sliten-1.18098398",
-      "pubDate": "2026-12-26T11:39:10+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/532d01fa8940dd8ade882dee2316512a2e76a8d8.jpg"
+      "title": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+      "link": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950",
+      "pubDate": "2026-12-26T16:08:47+00:00"
     }
   ]
 }
