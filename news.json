@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-25T20:58:43.515667+00:00",
+  "updatedAt": "2026-12-26T00:53:23.656596+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Sjekk! Det er 25 år mellom desse bileta",
-      "link": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943",
-      "pubDate": "2026-12-25T19:50:32+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/aeb90bd74221f1f220c71aa20859dab043b77efc.jpg"
+      "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
+      "link": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
+      "pubDate": "2026-12-25T22:27:04+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/881ca9527959e20ae1cc00196fc0c26f1c67a429.jpg"
     },
     {
-      "title": "Venter at 2027 sprenger varmerekorder",
-      "link": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
-      "pubDate": "2026-12-25T19:27:58+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/a9672c4e3196cc3e2442e126bc98971bec7c728f.jpg"
+      "title": "Mistenker at russisk fly krenka grensa til Finland",
+      "link": "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934",
+      "pubDate": "2026-12-25T10:56:05+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/3be30aee3b117730936e1a640eb43f9054c0e6b0.jpg"
     },
     {
-      "title": "Brann i to biler ved politistasjon",
-      "link": "https://www.nrk.no/artikkel/brann-i-to-biler-ved-politistasjon-1536951",
-      "pubDate": "2026-12-25T19:12:57+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d7561bc2450fef5ea10c9d31fb0126fde89c96f4.jpg"
+      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
+      "link": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
+      "pubDate": "2026-12-25T20:35:24+00:00"
     }
   ]
 }
