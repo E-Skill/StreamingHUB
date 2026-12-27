@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-26T22:24:14.718127+00:00",
+  "updatedAt": "2026-12-27T01:43:53.929758+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Massedrap i Florida: – Heilt mogleg å unngå",
+      "link": "https://www.nrk.no/artikkel/massedrap-i-florida-heilt-mogleg-a-unnga-1536994",
+      "pubDate": "2026-12-27T00:51:07+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7bf7c0f3c7c9483a965493c936f3cd3f370eea92.jpg"
+    },
+    {
+      "title": "Demonstrasjonar mot Israels nye regjering",
+      "link": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
+      "pubDate": "2026-12-26T23:31:05+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/07bb442c895627d36af606de0d8af6e92b820cb9.jpg"
+    },
     {
       "title": "Haaland brøt barriere med ny scoring: – Nådeløs",
       "link": "https://www.nrk.no/artikkel/haaland-brot-barriere-med-ny-scoring-nadelos-1536985",
       "pubDate": "2026-12-26T19:24:05+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/839d14f34bfc5d0291f3f7b543420036a5571240.jpg"
-    },
-    {
-      "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
-      "link": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
-      "pubDate": "2026-12-26T20:33:33+00:00"
-    },
-    {
-      "title": "Kommentar: Russland og Ukraina uenige om når Jesus ble født",
-      "link": "https://www.nrk.no/artikkel/russland-og-ukraina-uenige-om-nar-jesus-ble-fodt-1536239",
-      "pubDate": "2026-12-26T21:07:04+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d1758cdd27f51447c4446473624f3c1eb62e8992.jpg"
     }
   ]
 }
