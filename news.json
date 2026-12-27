@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-27T07:47:35.094661+00:00",
+  "updatedAt": "2026-12-27T14:55:34.595327+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "To skutt og drept i Stockholm",
-      "link": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996",
-      "pubDate": "2026-12-27T05:34:25+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/9cc063940c4ccfc675920dc620faa6c5a72d3090.jpg"
+      "title": "Tog evakuert i Danmark",
+      "link": "https://www.nrk.no/artikkel/tog-evakuert-i-danmark-1537019",
+      "pubDate": "2026-12-27T14:15:11+00:00"
     },
     {
-      "title": "Cubas president: – Vi overgir oss ikke til USA",
-      "link": "https://www.nrk.no/artikkel/cubas-president-vi-overgir-oss-ikke-til-usa-1536995",
-      "pubDate": "2026-12-27T04:59:25+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/91ecb6db0cf8373eb40de47b2e9ae51658d4f1b5.jpg"
+      "title": "Dekker kaster for VM-drømmen",
+      "link": "https://www.nrk.no/artikkel/dekker-kaster-for-vm-drommen-1536992",
+      "pubDate": "2026-12-27T14:07:46+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/e7befa55b42ac40941aabe990f86fce10bf985e9.jpg"
     },
     {
-      "title": "Massedrap i Florida: – Heilt mogleg å unngå",
-      "link": "https://www.nrk.no/artikkel/massedrap-i-florida-heilt-mogleg-a-unnga-1536994",
-      "pubDate": "2026-12-27T00:51:07+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7bf7c0f3c7c9483a965493c936f3cd3f370eea92.jpg"
+      "title": "Refser seg selv etter «begivenhetsløst» parti: – Totalt bortkastet",
+      "link": "https://www.nrk.no/sport/carlsen-ristet-pa-hodet_-_-det-er-litt-overraskende-1.18098521",
+      "pubDate": "2026-12-27T13:19:27+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d92594dda1d0c664ad6fcd77415d21e6fcb59642.jpg"
     }
   ]
 }
