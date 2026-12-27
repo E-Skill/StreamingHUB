@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-27T01:43:53.929758+00:00",
+  "updatedAt": "2026-12-27T07:47:35.094661+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "To skutt og drept i Stockholm",
+      "link": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996",
+      "pubDate": "2026-12-27T05:34:25+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/9cc063940c4ccfc675920dc620faa6c5a72d3090.jpg"
+    },
+    {
+      "title": "Cubas president: – Vi overgir oss ikke til USA",
+      "link": "https://www.nrk.no/artikkel/cubas-president-vi-overgir-oss-ikke-til-usa-1536995",
+      "pubDate": "2026-12-27T04:59:25+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/91ecb6db0cf8373eb40de47b2e9ae51658d4f1b5.jpg"
+    },
     {
       "title": "Massedrap i Florida: – Heilt mogleg å unngå",
       "link": "https://www.nrk.no/artikkel/massedrap-i-florida-heilt-mogleg-a-unnga-1536994",
       "pubDate": "2026-12-27T00:51:07+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7bf7c0f3c7c9483a965493c936f3cd3f370eea92.jpg"
-    },
-    {
-      "title": "Demonstrasjonar mot Israels nye regjering",
-      "link": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
-      "pubDate": "2026-12-26T23:31:05+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/07bb442c895627d36af606de0d8af6e92b820cb9.jpg"
-    },
-    {
-      "title": "Haaland brøt barriere med ny scoring: – Nådeløs",
-      "link": "https://www.nrk.no/artikkel/haaland-brot-barriere-med-ny-scoring-nadelos-1536985",
-      "pubDate": "2026-12-26T19:24:05+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/839d14f34bfc5d0291f3f7b543420036a5571240.jpg"
     }
   ]
 }
