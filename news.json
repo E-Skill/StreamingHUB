@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-27T19:17:12.375193+00:00",
+  "updatedAt": "2026-12-27T23:01:31.158146+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "– Det er så vidt det er nok snø, men det går bra",
-      "link": "https://www.nrk.no/artikkel/det-er-sa-vidt-det-er-nok-sno-men-det-gar-bra-1536769",
-      "pubDate": "2026-12-27T18:12:36+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/9818b8281d3c32356c575f1f6e3f3b24c9219eb0.jpg"
+      "title": "Støtten til vindkraft går ned",
+      "link": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
+      "pubDate": "2026-12-27T21:04:24+00:00"
     },
     {
-      "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
-      "link": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
-      "pubDate": "2026-12-27T18:38:34+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/3e88300051a585666aff1a3c790ca3b3ac440630.jpg"
+      "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
+      "link": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
+      "pubDate": "2026-12-27T20:37:23+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/3e7eb1f3aae5867195b833100cc7f12fd52b54a3.jpg"
     },
     {
-      "title": "Prøver å løse mysteriet bak Nordens største gravhaug",
-      "link": "https://www.nrk.no/artikkel/prover-a-lose-mysteriet-bak-nordens-storste-gravhaug-1535761",
-      "pubDate": "2026-12-27T18:36:29+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/d3cca78e5eea3be00f192e928897287bb36e4118.jpg"
+      "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
+      "link": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
+      "pubDate": "2026-12-27T20:04:48+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/bc944893bc18aeb2416ca84b4efe513fd450e169.jpg"
     }
   ]
 }
