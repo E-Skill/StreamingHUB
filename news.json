@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-28T10:32:33.516265+00:00",
+  "updatedAt": "2026-12-28T21:07:45.341703+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Juletrafikken over fjellet – her er det heilt stengt",
-      "link": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052",
-      "pubDate": "2026-12-28T09:46:02+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b61e994d0477f7e6383d0ac3933b9fea6355daf0.jpg"
+      "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
+      "link": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
+      "pubDate": "2026-12-28T20:23:08+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2a584772023f7c9ad816fe18a15cc3636beffee7.jpg"
     },
     {
-      "title": "Cuba fordømmer USAs angrep",
-      "link": "https://www.nrk.no/nyheter/cuba-fordommer-usas-angrep-1.18098622",
-      "pubDate": "2026-12-28T09:21:13+00:00"
+      "title": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
+      "link": "https://www.nrk.no/artikkel/ki-gjor-feil-i-legejournaler-en-god-venn-med-darlige-sider-1536825",
+      "pubDate": "2026-12-28T19:44:11+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/420fe23998ecbfc34f5df277d7d24110d683948a.jpg"
     },
     {
-      "title": "Fem sentrale spørsmål og svar om USAs angrep på Cuba",
-      "link": "https://www.nrk.no/artikkel/fem-sentrale-sporsmal-og-svar-om-usas-angrep-pa-cuba-1537046",
-      "pubDate": "2026-12-28T09:18:58+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/7860d9f79486cf3ad82fa319f73d4094e84387d5.jpg"
+      "title": "Sola ble norgesmester etter klokketrøbbel",
+      "link": "https://www.nrk.no/artikkel/sola-ble-norgesmester-etter-klokketrobbel-1537098",
+      "pubDate": "2026-12-28T18:55:08+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/49c75ac35dfd6b85ef78e2e27862a23a2925034c.jpg"
     }
   ]
 }
