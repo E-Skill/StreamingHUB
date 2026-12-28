@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-27T23:01:31.158146+00:00",
+  "updatedAt": "2026-12-28T02:48:25.652298+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Støtten til vindkraft går ned",
-      "link": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
-      "pubDate": "2026-12-27T21:04:24+00:00"
+      "title": "Serbia: Studentlista erklærer seier i presidentvalget",
+      "link": "https://www.nrk.no/nyheter/serbia_-studentlista-erklaerer-seier-i-presidentvalget-1.18098591",
+      "pubDate": "2026-12-28T01:11:05+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/b661c438b3b85753cdcc1f1e16bfa90a33e990d7.jpg"
     },
     {
-      "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
-      "link": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
-      "pubDate": "2026-12-27T20:37:23+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/3e7eb1f3aae5867195b833100cc7f12fd52b54a3.jpg"
+      "title": "Trump snur og vil ikke signere brikkelov mot Kina",
+      "link": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035",
+      "pubDate": "2026-12-28T00:12:29+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/970692050bfa1d6707a6b53a4aba8bf9c4614ddc.jpg"
     },
     {
-      "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
-      "link": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
-      "pubDate": "2026-12-27T20:04:48+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/bc944893bc18aeb2416ca84b4efe513fd450e169.jpg"
+      "title": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
+      "link": "https://www.nrk.no/artikkel/klar-for-stjernemote-blaser-i-hvem-jeg-spiller-mot-1536992",
+      "pubDate": "2026-12-27T14:07:46+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8d3fa3cb9e8bde3e1f9e71e6188612adc006baa8.jpg"
     }
   ]
 }
