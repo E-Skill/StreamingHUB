@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-29T11:37:40.992168+00:00",
+  "updatedAt": "2026-12-29T19:06:21.291719+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Slik blir vêret nyttårsaftan",
-      "link": "https://www.nrk.no/artikkel/slik-blir-veret-nyttarsaftan-1537060",
-      "pubDate": "2026-12-29T11:21:55+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2fe0c50f2cc02767f70fd4649bd58752f61d8bd9.jpg"
+      "title": "Mener Haaland-drakt er ulovlig: – Veldig uvanlig",
+      "link": "https://www.nrk.no/sport/mener-erling-braut-haaland-drakt-er-ulovlig_-_-veldig-uvanlig-1.18098901",
+      "pubDate": "2026-12-29T18:20:46+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/112a14249ab3b8ff1d1d27770c4a173c2e07d5bb.jpg"
     },
     {
-      "title": "Stavanger-komiker Dag Schreiner er død",
-      "link": "https://www.nrk.no/artikkel/stavanger-komiker-dag-schreiner-er-dod-1537146",
-      "pubDate": "2026-12-29T10:54:05+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ca1300ddabbb65ba163580d4dc4adcae10a2185f.jpg"
+      "title": "Åtvarar om regelkaos: – Staten skvisar kommunane",
+      "link": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427",
+      "pubDate": "2026-12-29T17:56:21+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/626ef836606d46abcf487b6abefc451f0e1b8f13.jpg"
     },
     {
-      "title": "Gult farevarsel om snø på Østlandet på nyttårsaften",
-      "link": "https://www.nrk.no/nyheter/gult-farevarsel-om-sno-pa-ostlandet-pa-nyttarsaften-1.18098812",
-      "pubDate": "2026-12-29T10:46:38+00:00"
+      "title": "Barn påkjørt av bil i Trondheim",
+      "link": "https://www.nrk.no/artikkel/barn-pakjort-av-bil-i-trondheim-1537185",
+      "pubDate": "2026-12-29T15:16:33+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/bbcd13116bde15495eab370cc523e7d45c274aa1.jpg"
     }
   ]
 }
