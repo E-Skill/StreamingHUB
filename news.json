@@ -1,24 +1,23 @@
 {
-  "updatedAt": "2026-12-28T21:07:45.341703+00:00",
+  "updatedAt": "2026-12-29T11:37:40.992168+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
-      "link": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
-      "pubDate": "2026-12-28T20:23:08+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2a584772023f7c9ad816fe18a15cc3636beffee7.jpg"
+      "title": "Slik blir vêret nyttårsaftan",
+      "link": "https://www.nrk.no/artikkel/slik-blir-veret-nyttarsaftan-1537060",
+      "pubDate": "2026-12-29T11:21:55+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2fe0c50f2cc02767f70fd4649bd58752f61d8bd9.jpg"
     },
     {
-      "title": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
-      "link": "https://www.nrk.no/artikkel/ki-gjor-feil-i-legejournaler-en-god-venn-med-darlige-sider-1536825",
-      "pubDate": "2026-12-28T19:44:11+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/420fe23998ecbfc34f5df277d7d24110d683948a.jpg"
+      "title": "Stavanger-komiker Dag Schreiner er død",
+      "link": "https://www.nrk.no/artikkel/stavanger-komiker-dag-schreiner-er-dod-1537146",
+      "pubDate": "2026-12-29T10:54:05+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ca1300ddabbb65ba163580d4dc4adcae10a2185f.jpg"
     },
     {
-      "title": "Sola ble norgesmester etter klokketrøbbel",
-      "link": "https://www.nrk.no/artikkel/sola-ble-norgesmester-etter-klokketrobbel-1537098",
-      "pubDate": "2026-12-28T18:55:08+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/49c75ac35dfd6b85ef78e2e27862a23a2925034c.jpg"
+      "title": "Gult farevarsel om snø på Østlandet på nyttårsaften",
+      "link": "https://www.nrk.no/nyheter/gult-farevarsel-om-sno-pa-ostlandet-pa-nyttarsaften-1.18098812",
+      "pubDate": "2026-12-29T10:46:38+00:00"
     }
   ]
 }
