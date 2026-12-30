@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-30T15:10:23.888218+00:00",
+  "updatedAt": "2026-12-30T21:17:40.042881+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "TV 2: Én pågrepet for Hermès-tyveri",
-      "link": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261",
-      "pubDate": "2026-12-30T13:58:08+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/92e82ef84eb2de61dd303f97102213ad6eeafe20.jpg"
+      "title": "Ukrainske Anastasiia rapporterer fra telt i egen stue: – Det er bisart",
+      "link": "https://www.nrk.no/artikkel/ukrainske-anastasiia-rapporterer-fra-telt-i-egen-stue-det-er-bisart-1537265",
+      "pubDate": "2026-12-30T19:16:01+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/bc567100d883ebc1892efcdd7bea5cd57c9507db.jpg"
     },
     {
-      "title": "Slik var kong Haralds siste år",
-      "link": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464",
-      "pubDate": "2026-12-30T13:56:11+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/aaca8cb504579c4ebee862aa156d7bb6ae80a434.jpg"
+      "title": "Bråk i VM-finalen: – Det er en kjempeskandale",
+      "link": "https://www.nrk.no/artikkel/brak-i-vm-finalen-det-er-en-kjempeskandale-1537275",
+      "pubDate": "2026-12-30T18:58:42+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1697d6cb6261768219785e71e1928d524a275396.jpg"
     },
     {
-      "title": "Dødsulykke på Strandafjellet",
-      "link": "https://www.nrk.no/artikkel/dodsulykke-pa-strandafjellet-1537259",
-      "pubDate": "2026-12-30T13:36:03+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/acd8531665bdcdfc8bd79ff9eb649cdc403a5054.jpg"
+      "title": "Stranda kval i Øygarden – har slite seg",
+      "link": "https://www.nrk.no/artikkel/stranda-kval-i-oygarden-har-slite-seg-1537269",
+      "pubDate": "2026-12-30T17:10:09+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/258713725ca92c38fd14e89c79d9ca4ecc6d0ff2.jpg"
     }
   ]
 }
