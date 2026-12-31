@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-31T08:43:46.260803+00:00",
+  "updatedAt": "2026-12-31T16:46:31.747439+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Er det slutt på «svenske tilstander»?",
-      "link": "https://www.nrk.no/artikkel/er-det-slutt-pa-svenske-tilstander-1537222",
-      "pubDate": "2026-12-31T08:35:52+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/26f3893688839747b5de2a04f2899b31cc2ca7ab.jpg"
+      "title": "Hurra for 2026. Ja, faktisk",
+      "link": "https://www.nrk.no/artikkel/hurra-for-2026-ja-faktisk-1537263",
+      "pubDate": "2026-12-31T16:08:41+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/34ed6d9473d2588f561ff0c75da403e2056ef403.jpg"
     },
     {
-      "title": "Storbylegevaktene blir nedringt – KI får skylda",
-      "link": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
-      "pubDate": "2026-12-31T07:19:05+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2e59fae3d8f6b21502101f70a8d51333717d42d8.jpg"
+      "title": "Hjerneforskar avlivar myte om dårleg hukommelse",
+      "link": "https://www.nrk.no/artikkel/hjerneforskar-avlivar-myte-om-darleg-hukommelse-1537328",
+      "pubDate": "2026-12-31T16:06:41+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/14a588dd0edfad9c6e9850eebd6ec52c1e6fc633.jpg"
     },
     {
-      "title": "Dette nyttårsforsettet kan gi deg bedre søvn: – Et fint triks",
-      "link": "https://www.nrk.no/artikkel/dette-nyttarsforsettet-kan-gi-deg-bedre-sovn-et-fint-triks-1535962",
-      "pubDate": "2026-12-31T07:18:49+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/0703832e2453770a5d85cfc2cd958adafcd5ee93.jpg"
+      "title": "Årets idrettsøyeblikk – hva husker du best?",
+      "link": "https://www.nrk.no/artikkel/arets-idrettsoyeblikk-hva-husker-du-best-1535862",
+      "pubDate": "2026-12-31T16:08:07+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/752b3acb57d7c155340a904b2480450d4c2789f1.jpg"
     }
   ]
 }
