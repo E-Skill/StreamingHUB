@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-31T01:47:27.763313+00:00",
+  "updatedAt": "2026-12-31T08:43:46.260803+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Biler brant ved bilforretning",
-      "link": "https://www.nrk.no/artikkel/biler-brant-ved-bilforretning-1537284",
-      "pubDate": "2026-12-31T00:16:30+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8eea7cdf020b512f937bebfc7812f64af812df90.jpg"
+      "title": "Er det slutt på «svenske tilstander»?",
+      "link": "https://www.nrk.no/artikkel/er-det-slutt-pa-svenske-tilstander-1537222",
+      "pubDate": "2026-12-31T08:35:52+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/26f3893688839747b5de2a04f2899b31cc2ca7ab.jpg"
     },
     {
-      "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
-      "link": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
-      "pubDate": "2026-12-30T22:17:43+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/328a3f20ed57400295af56110e83702f6ba39828.jpg"
+      "title": "Storbylegevaktene blir nedringt – KI får skylda",
+      "link": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
+      "pubDate": "2026-12-31T07:19:05+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/2e59fae3d8f6b21502101f70a8d51333717d42d8.jpg"
     },
     {
-      "title": "Dovrebana open att",
-      "link": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
-      "pubDate": "2026-12-30T21:18:33+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/3cc5b1c20fa5bc3594e0454814f9bdbeeb6c8bb8.jpg"
+      "title": "Dette nyttårsforsettet kan gi deg bedre søvn: – Et fint triks",
+      "link": "https://www.nrk.no/artikkel/dette-nyttarsforsettet-kan-gi-deg-bedre-sovn-et-fint-triks-1535962",
+      "pubDate": "2026-12-31T07:18:49+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/0703832e2453770a5d85cfc2cd958adafcd5ee93.jpg"
     }
   ]
 }
