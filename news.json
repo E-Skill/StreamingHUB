@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2026-12-31T22:23:02.278256+00:00",
+  "updatedAt": "2027-01-01T02:57:33.556818+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
+      "link": "https://www.nrk.no/nyheter/politiet_-person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
+      "pubDate": "2027-01-01T01:44:36+00:00"
+    },
+    {
+      "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
+      "link": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
+      "pubDate": "2026-12-31T22:27:33+00:00"
+    },
     {
       "title": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
       "link": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-kom-i-sinnssyk-fart-1537341",
       "pubDate": "2026-12-31T19:37:07+00:00",
       "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4379c551d2872b52bc0182d14da2e716863ba23f.jpg"
-    },
-    {
-      "title": "Kontroll på kraftig bilbrann i Drammen",
-      "link": "https://www.nrk.no/nyheter/kontroll-pa-kraftig-bilbrann-i-drammen-1.18099155",
-      "pubDate": "2026-12-31T18:55:48+00:00"
-    },
-    {
-      "title": "Nyttårstale om takksemd",
-      "link": "https://www.nrk.no/artikkel/nyttarstale-om-takksemd-1537336",
-      "pubDate": "2026-12-31T18:31:52+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ba9591dd8aacb06811b03310fb40d9209ccb550d.jpg"
     }
   ]
 }
