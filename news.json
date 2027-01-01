@@ -1,22 +1,24 @@
 {
-  "updatedAt": "2027-01-01T02:57:33.556818+00:00",
+  "updatedAt": "2027-01-01T10:36:30.128690+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
-      "link": "https://www.nrk.no/nyheter/politiet_-person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
-      "pubDate": "2027-01-01T01:44:36+00:00"
+      "title": "Nyttårsbarnet født klokken 00.01",
+      "link": "https://www.nrk.no/artikkel/nyttarsbarnet-fodt-klokken-0001-1537370",
+      "pubDate": "2027-01-01T10:22:10+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/ab33a0333622ba940a6da6168b3216cec1b96726.jpg"
     },
     {
-      "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
-      "link": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
-      "pubDate": "2026-12-31T22:27:33+00:00"
+      "title": "Norsk stjerneskudd disket: – Jeg er lei meg",
+      "link": "https://www.nrk.no/artikkel/norsk-stjerneskudd-disket-jeg-er-lei-meg-1537362",
+      "pubDate": "2027-01-01T10:13:35+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/1513d36cff70c105f6c3423f4eeb8e5a1ad95d97.jpg"
     },
     {
-      "title": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
-      "link": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-kom-i-sinnssyk-fart-1537341",
-      "pubDate": "2026-12-31T19:37:07+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/4379c551d2872b52bc0182d14da2e716863ba23f.jpg"
+      "title": "Ole (16) omkom på Strandafjellet",
+      "link": "https://www.nrk.no/artikkel/ole-16-omkom-pa-strandafjellet-1537366",
+      "pubDate": "2027-01-01T09:45:13+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/31408f3ab03527ce0054c247b0178cb758c13ae2.jpg"
     }
   ]
 }
