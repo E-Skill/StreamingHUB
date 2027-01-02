@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2027-01-02T04:45:30.628511+00:00",
+  "updatedAt": "2027-01-02T11:49:44.795684+00:00",
   "logo": null,
   "articles": [
     {
-      "title": "USA brukte «alle bombers mor» i angrep på Iran",
-      "link": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396",
-      "pubDate": "2027-01-02T02:35:53+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/dfb6fafb44bc7a3e52f873a67da3c996bfde87d6.jpg"
+      "title": "AFP: Israel sier de gjennomfører omfattende angrep mot iransk atomanlegg",
+      "link": "https://www.nrk.no/nyheter/afp_-israel-sier-de-gjennomforer-omfattende-angrep-mot-iransk-atomanlegg-1.18099251",
+      "pubDate": "2027-01-02T11:23:09+00:00"
     },
     {
-      "title": "Israel: Iran har skutt missiler mot Israel",
-      "link": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212",
-      "pubDate": "2027-01-01T23:57:03+00:00"
+      "title": "USA og Israel angriper Iran: Dette har skjedd",
+      "link": "https://www.nrk.no/artikkel/usa-og-israel-angriper-iran-dette-har-skjedd-1537397",
+      "pubDate": "2027-01-02T10:41:30+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/79c3f4eb1e662494e630069cd523a4134fe14b46.jpg"
     },
     {
-      "title": "USA og Israel har angrepet Iran",
-      "link": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
-      "pubDate": "2027-01-01T22:51:36+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/44ef07b2f1e3f18aa3705eb9e10c284737d7c8bf.jpg"
+      "title": "Minst 850 nordmenn oppholder seg i Midtøsten – UD advarer om at situasjonen kan endre seg",
+      "link": "https://www.nrk.no/nyheter/minst-850-nordmenn-oppholder-seg-i-midtosten-_-ud-advarer-om-at-situasjonen-kan-endre-seg-1.18099269",
+      "pubDate": "2027-01-02T10:32:39+00:00"
     }
   ]
 }
