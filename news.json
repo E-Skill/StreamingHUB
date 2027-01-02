@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2027-01-01T23:58:07.245921+00:00",
+  "updatedAt": "2027-01-02T04:45:30.628511+00:00",
   "logo": null,
   "articles": [
+    {
+      "title": "USA brukte «alle bombers mor» i angrep på Iran",
+      "link": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396",
+      "pubDate": "2027-01-02T02:35:53+00:00",
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/dfb6fafb44bc7a3e52f873a67da3c996bfde87d6.jpg"
+    },
+    {
+      "title": "Israel: Iran har skutt missiler mot Israel",
+      "link": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212",
+      "pubDate": "2027-01-01T23:57:03+00:00"
+    },
     {
       "title": "USA og Israel har angrepet Iran",
       "link": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
       "pubDate": "2027-01-01T22:51:36+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/8c30db51bd4942934fa8a39576c7afcc7a749d5f.jpg"
-    },
-    {
-      "title": "AFP: Eksplosjoner i Teheran",
-      "link": "https://www.nrk.no/nyheter/afp_-eksplosjoner-i-teheran-1.18099211",
-      "pubDate": "2027-01-01T22:45:51+00:00"
-    },
-    {
-      "title": "Frankrike: Kopiar av 70.000 ID-kort kan vera på avvegar",
-      "link": "https://www.nrk.no/artikkel/frankrike-kopiar-av-70000-id-kort-kan-vera-pa-avvegar-1534899",
-      "pubDate": "2027-01-01T21:36:03+00:00",
-      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/6f3dcbd8392be2dc628a596bfb061e1d7d0de24a.jpg"
+      "image": "https://raw.githubusercontent.com/E-Skill/StreamingHUB/main/static/news/44ef07b2f1e3f18aa3705eb9e10c284737d7c8bf.jpg"
     }
   ]
 }
